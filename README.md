@@ -3,6 +3,7 @@
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-go?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-1,072-06b6d4)
+[![Contributors](https://img.shields.io/github/contributors/abordage/awesome-go?color=blue)](https://github.com/abordage/awesome-go/graphs/contributors)
 ![Total Stars](https://img.shields.io/badge/total%20stars-4,930,860-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-go)](LICENSE)
 
