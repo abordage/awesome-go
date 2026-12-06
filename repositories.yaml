@@ -137,6 +137,8 @@ categories:
             description: Session management for web servers
           - url: https://github.com/jellydator/sessionup
           - url: https://github.com/brianvoe/sjwt
+          - url: https://github.com/casdoor/casdoor
+          - url: https://github.com/ory/hydra
       - name: Authorization
         repos:
           - url: https://github.com/casbin/casbin
@@ -583,6 +585,7 @@ categories:
             description: Database clustering for MySQL
           - url: https://github.com/wesql/wescale
             description: MySQL proxy with read/write split
+          - url: https://github.com/benbjohnson/litestream
       - name: Databases Implemented in Go
         repos:
           - url: https://github.com/dgraph-io/badger
@@ -634,6 +637,7 @@ categories:
             description: Fast time series database and monitoring
           - url: https://github.com/marcboeker/go-duckdb
           - url: https://github.com/claygod/transaction
+          - url: https://github.com/weaviate/weaviate
       - name: Distributed Storage
         repos:
           - url: https://github.com/juicedata/juicefs
@@ -758,6 +762,8 @@ categories:
             description: Cloud backup tool
           - url: https://github.com/restic/restic
             description: Fast, secure backup program
+          - url: https://github.com/rclone/rclone
+          - url: https://github.com/syncthing/syncthing
       - name: Build Automation
         repos:
           - url: https://github.com/air-verse/air
@@ -791,6 +797,7 @@ categories:
             description: Fast website link checker
           - url: https://github.com/woodpecker-ci/woodpecker
             description: Simple, powerful CI/CD engine
+          - url: https://github.com/nektos/act
       - name: Containers
         repos:
           - url: https://github.com/s0rg/decompose
@@ -800,6 +807,15 @@ categories:
           - url: https://github.com/moby/moby
             description: Container ecosystem components
           - url: https://github.com/traefik/traefik
+          - url: https://github.com/containerd/containerd
+          - url: https://github.com/opencontainers/runc
+          - url: https://github.com/distribution/distribution
+          - url: https://github.com/goharbor/harbor
+          - url: https://github.com/jesseduffield/lazydocker
+          - url: https://github.com/lima-vm/lima
+          - url: https://github.com/abiosoft/colima
+          - url: https://github.com/nicholas-fedor/watchtower
+          - url: https://github.com/google/cadvisor
       - name: DevOps Utilities
         repos:
           - url: https://github.com/chrismckenzie/dropship
@@ -839,6 +855,12 @@ categories:
           - url: https://github.com/megaease/easeprobe
             description: Service health monitoring tool
           - url: https://github.com/kazhuravlev/healthcheck
+          - url: https://github.com/grafana/grafana
+          - url: https://github.com/grafana/loki
+          - url: https://github.com/grafana/tempo
+          - url: https://github.com/influxdata/telegraf
+          - url: https://github.com/open-telemetry/opentelemetry-collector
+          - url: https://github.com/aquasecurity/trivy
       - name: Infrastructure
         repos:
           - url: https://github.com/aptly-dev/aptly
@@ -850,6 +872,8 @@ categories:
           - url: https://github.com/oxyno-zeta/s3-proxy
             description: S3 reverse proxy with auth
           - url: https://github.com/peak/s5cmd
+          - url: https://github.com/pulumi/pulumi
+          - url: https://github.com/gravitational/teleport
       - name: Kubernetes
         repos:
           - url: https://github.com/getanteon/alaz
@@ -873,6 +897,17 @@ categories:
             description: Watches Kubernetes and reports what broke, why, and what to do
           - url: https://github.com/kubernetes/minikube
           - url: https://github.com/stefanprodan/podinfo
+          - url: https://github.com/helm/helm
+          - url: https://github.com/derailed/k9s
+          - url: https://github.com/kubernetes-sigs/kustomize
+          - url: https://github.com/kubernetes/kops
+          - url: https://github.com/argoproj/argo-cd
+          - url: https://github.com/GoogleContainerTools/skaffold
+          - url: https://github.com/kubernetes-sigs/metrics-server
+          - url: https://github.com/stern/stern
+          - url: https://github.com/cilium/cilium
+          - url: https://github.com/istio/istio
+          - url: https://github.com/linkerd/linkerd2
       - name: Load Testing
         repos:
           - url: https://github.com/codesenberg/bombardier
@@ -923,6 +958,7 @@ categories:
             description: IPFS daemon with CLI, HTTP gateway, and RPC
           - url: https://github.com/lightningnetwork/lnd
           - url: https://github.com/gagliardetto/solana-go
+          - url: https://github.com/hyperledger/fabric
       - name: Financial
         repos:
           - url: https://github.com/moov-io/ach
@@ -1101,6 +1137,7 @@ categories:
             description: Hot reload Go code without restart
           - url: https://github.com/alajmo/sake
             description: Task runner for local and remote hosts
+          - url: https://github.com/go-delve/delve
   - name: Hardware & IoT
     subcategories:
       - name: Hardware
@@ -1142,6 +1179,8 @@ categories:
             description: High-performance recursive DNS
           - url: https://github.com/0xERR0R/blocky
             description: DNS ad-blocker for local networks
+          - url: https://github.com/coredns/coredns
+          - url: https://github.com/mr-karan/doggo
       - name: Distributed Utilities
         repos:
           - url: https://github.com/capillariesio/capillaries
@@ -1330,6 +1369,11 @@ categories:
           - url: https://github.com/xjasonlyu/tun2socks
             description: TUN to SOCKS proxy
           - url: https://github.com/songgao/water
+          - url: https://github.com/tailscale/tailscale
+          - url: https://github.com/juanfont/headscale
+          - url: https://github.com/slackhq/nebula
+          - url: https://github.com/netbirdio/netbird
+          - url: https://github.com/fatedier/frp
   - name: Queues & Pub/Sub
     subcategories:
       - name: Brokers
@@ -1481,6 +1525,7 @@ categories:
           - url: https://github.com/go-acme/lego
           - url: https://github.com/adrianosela/sslmgr
             description: SSL certificate abstraction
+          - url: https://github.com/smallstep/certificates
       - name: Cryptography
         repos:
           - url: https://github.com/FiloSottile/age
@@ -1507,6 +1552,7 @@ categories:
             description: Zanzibar-inspired permissions DB
           - url: https://github.com/lingrino/vaku
             description: Extended Vault API and CLI
+          - url: https://github.com/rfjakob/gocryptfs
       - name: WAF & Protection
         repos:
           - url: https://github.com/cossacklabs/acra
@@ -1939,6 +1985,11 @@ categories:
             description: Check yopmail from CLI
           - url: https://github.com/chenquan/diskusage
             description: Fast disk usage analyzer
+          - url: https://github.com/jesseduffield/lazygit
+          - url: https://github.com/cli/cli
+          - url: https://github.com/gohugoio/hugo
+          - url: https://github.com/charmbracelet/gum
+          - url: https://github.com/wtfutil/wtf
       - name: Data Conversion
         repos:
           - url: https://github.com/shockerli/cvt
@@ -2331,6 +2382,7 @@ categories:
           - url: https://github.com/chaindead/modup
             description: TUI for Go dependency updates
           - url: https://github.com/marwanhawari/stew
+          - url: https://github.com/gomods/athens
       - name: Version Control
         repos:
           - url: https://github.com/jfrog/froggit-go
@@ -2518,3 +2570,5 @@ categories:
           - url: https://github.com/redpanda-data/connect
           - url: https://github.com/jf-tech/omniparser
             description: ETL streaming parser for Go
+          - url: https://github.com/temporalio/temporal
+          - url: https://github.com/argoproj/argo-workflows
