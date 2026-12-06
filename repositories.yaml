@@ -1315,6 +1315,7 @@ categories:
           - url: https://github.com/fish-tennis/gnet
             description: high performance net library for game server
           - url: https://github.com/xtaci/kcp-go
+            description: "Reliable UDP library for Go, with error correction"
           - url: https://github.com/xtaci/kcptun
             description: Quantum-safe secure tunnel
           - url: https://github.com/lesismal/nbio
