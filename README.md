@@ -936,7 +936,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 ### TCP/UDP Frameworks
 
 - [panjf2000/gnet](https://github.com/panjf2000/gnet) — High-performance event-loop network ☆`11,280`
-- [xtaci/kcp-go](https://github.com/xtaci/kcp-go) — A high-performance, reliable UDP transport library for Go featuring Forward Error Correction (FEC) and packet-level encryption. ☆`4,555`
+- [xtaci/kcp-go](https://github.com/xtaci/kcp-go) — Reliable UDP library for Go, with error correction ☆`4,555`
 - [cloudwego/netpoll](https://github.com/cloudwego/netpoll) — High-performance I/O framework ☆`4,617`
 - [lesismal/nbio](https://github.com/lesismal/nbio) — High-performance network library ☆`2,756`
 - [xtaci/gaio](https://github.com/xtaci/gaio) — High-performance, minimalist async-io (proactor) networking for Golang. ☆`916`
