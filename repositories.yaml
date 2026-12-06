@@ -138,7 +138,9 @@ categories:
           - url: https://github.com/jellydator/sessionup
           - url: https://github.com/brianvoe/sjwt
           - url: https://github.com/casdoor/casdoor
+            description: "Identity and access management server"
           - url: https://github.com/ory/hydra
+            description: "OAuth2 and OpenID Connect server"
       - name: Authorization
         repos:
           - url: https://github.com/casbin/casbin
@@ -638,6 +640,7 @@ categories:
           - url: https://github.com/marcboeker/go-duckdb
           - url: https://github.com/claygod/transaction
           - url: https://github.com/weaviate/weaviate
+            description: "Vector database for objects and embeddings"
       - name: Distributed Storage
         repos:
           - url: https://github.com/juicedata/juicefs
@@ -763,6 +766,7 @@ categories:
           - url: https://github.com/restic/restic
             description: Fast, secure backup program
           - url: https://github.com/rclone/rclone
+            description: "Syncs files with cloud storage"
           - url: https://github.com/syncthing/syncthing
       - name: Build Automation
         repos:
@@ -809,13 +813,17 @@ categories:
           - url: https://github.com/traefik/traefik
           - url: https://github.com/containerd/containerd
           - url: https://github.com/opencontainers/runc
+            description: "Runs containers from an OCI bundle"
           - url: https://github.com/distribution/distribution
+            description: "Stores and serves OCI container images"
           - url: https://github.com/goharbor/harbor
+            description: "Container registry with access control and scanning"
           - url: https://github.com/jesseduffield/lazydocker
           - url: https://github.com/lima-vm/lima
           - url: https://github.com/abiosoft/colima
           - url: https://github.com/nicholas-fedor/watchtower
           - url: https://github.com/google/cadvisor
+            description: "Reports resource use of running containers"
       - name: DevOps Utilities
         repos:
           - url: https://github.com/chrismckenzie/dropship
@@ -856,11 +864,15 @@ categories:
             description: Service health monitoring tool
           - url: https://github.com/kazhuravlev/healthcheck
           - url: https://github.com/grafana/grafana
+            description: "Dashboards for metrics, logs, and traces"
           - url: https://github.com/grafana/loki
           - url: https://github.com/grafana/tempo
+            description: "Stores distributed traces"
           - url: https://github.com/influxdata/telegraf
+            description: "Collects metrics, logs, and events"
           - url: https://github.com/open-telemetry/opentelemetry-collector
           - url: https://github.com/aquasecurity/trivy
+            description: "Finds vulnerabilities and secrets in images and repos"
       - name: Infrastructure
         repos:
           - url: https://github.com/aptly-dev/aptly
@@ -874,6 +886,7 @@ categories:
           - url: https://github.com/peak/s5cmd
           - url: https://github.com/pulumi/pulumi
           - url: https://github.com/gravitational/teleport
+            description: "Access gateway for servers, Kubernetes, and databases"
       - name: Kubernetes
         repos:
           - url: https://github.com/getanteon/alaz
@@ -901,13 +914,16 @@ categories:
           - url: https://github.com/derailed/k9s
           - url: https://github.com/kubernetes-sigs/kustomize
           - url: https://github.com/kubernetes/kops
+            description: "Installs and upgrades Kubernetes clusters"
           - url: https://github.com/argoproj/argo-cd
           - url: https://github.com/GoogleContainerTools/skaffold
           - url: https://github.com/kubernetes-sigs/metrics-server
+            description: "Container metrics for Kubernetes autoscaling"
           - url: https://github.com/stern/stern
           - url: https://github.com/cilium/cilium
           - url: https://github.com/istio/istio
           - url: https://github.com/linkerd/linkerd2
+            description: "Service mesh for Kubernetes"
       - name: Load Testing
         repos:
           - url: https://github.com/codesenberg/bombardier
@@ -959,6 +975,7 @@ categories:
           - url: https://github.com/lightningnetwork/lnd
           - url: https://github.com/gagliardetto/solana-go
           - url: https://github.com/hyperledger/fabric
+            description: "Permissioned distributed ledger"
       - name: Financial
         repos:
           - url: https://github.com/moov-io/ach
@@ -1371,9 +1388,13 @@ categories:
           - url: https://github.com/songgao/water
           - url: https://github.com/tailscale/tailscale
           - url: https://github.com/juanfont/headscale
+            description: "Self-hosted control server for Tailscale"
           - url: https://github.com/slackhq/nebula
+            description: "Overlay network for hosts you control"
           - url: https://github.com/netbirdio/netbird
+            description: "Mesh network across machines you control"
           - url: https://github.com/fatedier/frp
+            description: "Reverse proxy for a server behind NAT"
   - name: Queues & Pub/Sub
     subcategories:
       - name: Brokers
@@ -1526,6 +1547,7 @@ categories:
           - url: https://github.com/adrianosela/sslmgr
             description: SSL certificate abstraction
           - url: https://github.com/smallstep/certificates
+            description: "Private certificate authority and ACME server"
       - name: Cryptography
         repos:
           - url: https://github.com/FiloSottile/age
