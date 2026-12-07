@@ -7,34 +7,40 @@ categories:
       - name: AI APIs
         repos:
           - url: https://github.com/sashabaranov/go-openai
-            description: OpenAI API client for Go
+            description: "Calls the OpenAI API, including chat, images, and audio"
           - url: https://github.com/otiai10/openaigo
             description: OpenAI GPT client library
           - url: https://github.com/wit-ai/wit-go
+            description: "Calls the wit.ai HTTP API"
       - name: Artificial Intelligence
         repos:
           - url: https://github.com/philippgille/chromem-go
-            description: Embeddable vector database for Go
+            description: "Stores embeddings in the process, with no separate database"
           - url: https://github.com/tmc/langchaingo
+            description: "Builds LLM apps in Go from chains, tools, and models"
           - url: https://github.com/mudler/LocalAI
-            description: Local OpenAI alternative
+            description: "Runs open models for chat, images, and speech on your machines"
           - url: https://github.com/ollama/ollama
-            description: Run LLMs locally
+            description: "Runs open models on your machine, or through its cloud"
           - url: https://github.com/presbrey/ollamafarm
-            description: Manage multiple Ollama instances
+            description: "Picks an Ollama server and fails over when one is down"
           - url: https://github.com/universal-tool-calling-protocol/go-utcp
+            description: "Finds and calls UTCP tools from one client"
           - url: https://github.com/maximhq/bifrost
-            description: Fastest LLM gateway for Go
+            description: "Routes one OpenAI-style API to many model providers"
       - name: Machine Learning
         repos:
           - url: https://github.com/jbrukh/bayesian
+            description: "Classifies text with a naive Bayes model"
           - url: https://github.com/ryanbressler/CloudForest
           - url: https://github.com/MaxHalford/eaopt
           - url: https://github.com/Fontinalis/fonet
           - url: https://github.com/e-XpertSolutions/go-cluster
           - url: https://github.com/patrikeh/go-deep
+            description: "Trains a small feed-forward network on the CPU"
           - url: https://github.com/sjwhitworth/golearn
           - url: https://github.com/gomlx/gomlx
+            description: "Trains and runs models in Go, with GPU math"
           - url: https://github.com/c-bata/goptuna
           - url: https://github.com/timkaye11/goRecommend
           - url: https://github.com/gorgonia/gorgonia
@@ -42,6 +48,7 @@ categories:
           - url: https://github.com/otiai10/gosseract
             description: OCR using Tesseract in Go
           - url: https://github.com/knights-analytics/hugot
+            description: "Runs ONNX transformer pipelines for text, vision, and audio"
           - url: https://github.com/BayesWitnesses/m2cgen
           - url: https://github.com/ThePaw/probab
           - url: https://github.com/malaschitz/randomForest
@@ -52,64 +59,83 @@ categories:
       - name: Audio
         repos:
           - url: https://github.com/mewkiz/flac
+            description: "Reads FLAC streams, frames, and metadata"
           - url: https://github.com/Comcast/gaad
           - url: https://github.com/DylanMeeus/GoAudio
           - url: https://github.com/dh1tw/gosamplerate
           - url: https://github.com/gen2brain/malgo
+            description: "Plays and captures audio through miniaudio"
           - url: https://github.com/tosone/minimp3
-            description: Decode mp3
+            description: "Decodes MP3 frames into PCM"
           - url: https://github.com/ebitengine/oto
-            description: A low-level library to play sound on multiple platforms
+            description: "Plays sound from memory or a stream, with no Cgo"
           - url: https://github.com/gordonklaus/portaudio
+            description: "Plays and records audio through PortAudio"
       - name: Images
         repos:
           - url: https://github.com/anthonynsimon/bild
+            description: "Processes images in parallel, in pure Go"
           - url: https://github.com/aofei/cameron
+            description: "Draws GitHub-style identicon avatars"
           - url: https://github.com/tdewolff/canvas
+            description: "Draws vector graphics to SVG, PDF, and raster images"
           - url: https://github.com/marekm4/color-extractor
           - url: https://github.com/gojek/darkroom
             description: Image processing engine and proxy service
           - url: https://github.com/disintegration/gift
           - url: https://github.com/qmuntal/gltf
+            description: "Reads and writes glTF and GLB files"
           - url: https://github.com/ungerik/go-cairo
+            description: "Draws with cairo and can use a Go image"
           - url: https://github.com/koyachi/go-nude
           - url: https://github.com/yeqown/go-qrcode
-            description: Customizable QR code generator
+            description: "Draws a QR code from version 1 through 40"
           - url: https://github.com/kolesa-team/go-webp
-            description: "Pure Go WebP encoder and decoder: lossy, lossless and alpha"
+            description: "Encodes and decodes lossy and lossless WebP, with no cgo"
           - url: https://github.com/hybridgroup/gocv
-            description: Computer vision with OpenCV 4
+            description: "Calls OpenCV 4 for computer vision"
           - url: https://github.com/davidbyttow/govips
+            description: "Resizes and processes images through libvips"
           - url: https://github.com/gographics/imagick
+            description: "Calls ImageMagick through the MagickWand C API"
           - url: https://github.com/cshum/imagor
+            description: "Resizes and transforms images through an HTTP server"
           - url: https://github.com/thoas/picfit
+            description: "Resizes images in front of your own storage"
           - url: https://github.com/auyer/steganography
-            description: LSB steganography in pure Go
+            description: "Hides a file in an image and reads it back"
           - url: https://github.com/DimitarPetrov/stegify
           - url: https://github.com/Pixboost/transformimgs
+            description: "Transforms images over HTTP, including WebP and AVIF"
           - url: https://github.com/HugoSmits86/nativewebp
+            description: "Encodes lossless WebP without libwebp"
           - url: https://github.com/piglig/go-qr
+            description: "Encodes, styles, and decodes a QR code"
       - name: Video
         repos:
           - url: https://github.com/asticode/go-astits
+            description: "Demuxes and muxes MPEG transport streams"
           - url: https://github.com/unki2aut/go-mpd
-            description: MPEG-DASH manifest library
+            description: "Parses and writes MPEG-DASH manifests"
           - url: https://github.com/adrg/libvlc-go
-            description: Go bindings for libVLC
+            description: "Plays media through libVLC"
           - url: https://github.com/Eyevinn/mp4ff
-            description: MP4/ISOBMFF tools and library
+            description: "Parses and writes fragmented and progressive MP4 files"
           - url: https://github.com/korandiz/v4l
           - url: https://github.com/Eyevinn/hls-m3u8
+            description: "Parses and writes HLS m3u8 playlists"
           - url: https://github.com/jonoton/scout
-            description: Video surveillance with motion detection
+            description: "Watches IP cameras and records when it sees a person or a car"
           - url: https://github.com/asticode/go-astisub
-            description: Manipulate subtitles in Go
+            description: "Reads and writes SRT, WebVTT, ASS, and TTML subtitles"
           - url: https://github.com/asticode/go-astiav
+            description: "Calls FFmpeg through Go bindings for n9.0"
   - name: Auth
     subcategories:
       - name: Authentication
         repos:
           - url: https://github.com/aarondl/authboss
+            description: "Adds modular login and account features to a web app"
           - url: https://github.com/essentialkaos/branca
             description: Encrypted API tokens
           - url: https://github.com/mengzhuo/cookiestxt
@@ -121,26 +147,29 @@ categories:
           - url: https://github.com/Kwynto/gosession
             description: Quick session for net/http
           - url: https://github.com/markbates/goth
-            description: Multi-provider authentication
+            description: "Signs a web app in through many OAuth providers"
           - url: https://github.com/abraithwaite/jeff
           - url: https://github.com/cristalhq/jwt
           - url: https://github.com/golang-jwt/jwt
+            description: "Creates and checks JSON Web Tokens"
           - url: https://github.com/lestrrat-go/jwx
-            description: Complete JWx implementation
+            description: "Signs, encrypts, and checks JOSE tokens, including JWT"
           - url: https://github.com/golang/oauth2
+            description: "Acts as an OAuth 2.0 client"
           - url: https://github.com/zitadel/oidc
             description: OpenID Connect client and server
           - url: https://github.com/openshift/osin
           - url: https://github.com/RijulGulati/otpgen
           - url: https://github.com/alexedwards/scs
+            description: "Loads and saves HTTP session data in middleware"
           - url: https://github.com/icza/session
             description: Session management for web servers
           - url: https://github.com/jellydator/sessionup
           - url: https://github.com/brianvoe/sjwt
           - url: https://github.com/casdoor/casdoor
-            description: "Identity and access management server"
+            description: "Signs users in through OAuth, OIDC, SAML, and LDAP"
           - url: https://github.com/ory/hydra
-            description: "OAuth2 and OpenID Connect server"
+            description: "Serves OAuth 2.0 and OpenID Connect, and uses your login app"
       - name: Authorization
         repos:
           - url: https://github.com/casbin/casbin
