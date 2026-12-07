@@ -182,84 +182,84 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="ai--machine-learning--ai-apis"></a>
 **AI APIs**
 
-- OpenAI API client for Go [sashabaranov/go-openai](https://github.com/sashabaranov/go-openai) ☆`10,812`
-- Go client for wit.ai HTTP API [wit-ai/wit-go](https://github.com/wit-ai/wit-go) ☆`170`
+- Calls the OpenAI API, including chat, images, and audio [sashabaranov/go-openai](https://github.com/sashabaranov/go-openai) ☆`10,812`
+- Calls the wit.ai HTTP API [wit-ai/wit-go](https://github.com/wit-ai/wit-go) ☆`170`
 
 <a id="ai--machine-learning--artificial-intelligence"></a>
 **Artificial Intelligence**
 
-- Run LLMs locally [ollama/ollama](https://github.com/ollama/ollama) ☆`189,307`
-- Local OpenAI alternative [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,719`
-- Fastest LLM gateway for Go [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,226`
-- LangChain for Go, the easiest way to write LLM-based programs in Go [tmc/langchaingo](https://github.com/tmc/langchaingo) ☆`9,810`
-- Embeddable vector database for Go [philippgille/chromem-go](https://github.com/philippgille/chromem-go) ☆`1,077`
-- Official Go implementation of the UTCP [universal-tool-calling-protocol/go-utcp](https://github.com/universal-tool-calling-protocol/go-utcp) ☆`139`
-- Manage multiple Ollama instances [presbrey/ollamafarm](https://github.com/presbrey/ollamafarm) ☆`103`
+- Runs open models on your machine, or through its cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`189,307`
+- Runs open models for chat, images, and speech on your machines [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,719`
+- Routes one OpenAI-style API to many model providers [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,226`
+- Builds LLM apps in Go from chains, tools, and models [tmc/langchaingo](https://github.com/tmc/langchaingo) ☆`9,810`
+- Stores embeddings in the process, with no separate database [philippgille/chromem-go](https://github.com/philippgille/chromem-go) ☆`1,077`
+- Finds and calls UTCP tools from one client [universal-tool-calling-protocol/go-utcp](https://github.com/universal-tool-calling-protocol/go-utcp) ☆`139`
+- Picks an Ollama server and fails over when one is down [presbrey/ollamafarm](https://github.com/presbrey/ollamafarm) ☆`103`
 
 <a id="ai--machine-learning--machine-learning"></a>
 **Machine Learning**
 
-- GoMLX: An Accelerated Machine Learning Framework For Go [gomlx/gomlx](https://github.com/gomlx/gomlx) ☆`1,707`
-- Naive Bayesian Classification for Golang. [jbrukh/bayesian](https://github.com/jbrukh/bayesian) ☆`815`
-- Onnx transformer pipelines in Golang [knights-analytics/hugot](https://github.com/knights-analytics/hugot) ☆`668`
-- Artificial Neural Network [patrikeh/go-deep](https://github.com/patrikeh/go-deep) ☆`555`
+- Trains and runs models in Go, with GPU math [gomlx/gomlx](https://github.com/gomlx/gomlx) ☆`1,707`
+- Classifies text with a naive Bayes model [jbrukh/bayesian](https://github.com/jbrukh/bayesian) ☆`815`
+- Runs ONNX transformer pipelines for text, vision, and audio [knights-analytics/hugot](https://github.com/knights-analytics/hugot) ☆`668`
+- Trains a small feed-forward network on the CPU [patrikeh/go-deep](https://github.com/patrikeh/go-deep) ☆`555`
 ## Audio & Video
 
 
 <a id="audio--video--audio"></a>
 **Audio**
 
-- A low-level library to play sound on multiple platforms [ebitengine/oto](https://github.com/ebitengine/oto) ☆`1,991`
-- Go bindings for the PortAudio audio I/O library [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) ☆`846`
-- Mini audio library [gen2brain/malgo](https://github.com/gen2brain/malgo) ☆`441`
-- Package flac provides access to FLAC (Free Lossless Audio Codec) streams. [mewkiz/flac](https://github.com/mewkiz/flac) ☆`368`
-- Decode mp3 [tosone/minimp3](https://github.com/tosone/minimp3) ☆`135`
+- Plays sound from memory or a stream, with no Cgo [ebitengine/oto](https://github.com/ebitengine/oto) ☆`1,991`
+- Plays and records audio through PortAudio [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) ☆`846`
+- Plays and captures audio through miniaudio [gen2brain/malgo](https://github.com/gen2brain/malgo) ☆`441`
+- Reads FLAC streams, frames, and metadata [mewkiz/flac](https://github.com/mewkiz/flac) ☆`368`
+- Decodes MP3 frames into PCM [tosone/minimp3](https://github.com/tosone/minimp3) ☆`135`
 
 <a id="audio--video--images"></a>
 **Images**
 
-- Computer vision with OpenCV 4 [hybridgroup/gocv](https://github.com/hybridgroup/gocv) ☆`7,521`
-- Image processing algorithms in pure Go [anthonynsimon/bild](https://github.com/anthonynsimon/bild) ☆`4,223`
-- Fast, secure image processing server and Go library, using libvips [cshum/imagor](https://github.com/cshum/imagor) ☆`4,071`
-- An image resizing server written in Go [thoas/picfit](https://github.com/thoas/picfit) ☆`2,340`
-- Go binding to ImageMagick's MagickWand C API [gographics/imagick](https://github.com/gographics/imagick) ☆`1,878`
-- Vector graphics in Go [tdewolff/canvas](https://github.com/tdewolff/canvas) ☆`1,852`
-- A lightning fast image processing and resizing library for Go [davidbyttow/govips](https://github.com/davidbyttow/govips) ☆`1,684`
-- Customizable QR code generator [yeqown/go-qrcode](https://github.com/yeqown/go-qrcode) ☆`869`
-- Native webp encoder for Go [HugoSmits86/nativewebp](https://github.com/HugoSmits86/nativewebp) ☆`461`
-- LSB steganography in pure Go [auyer/steganography](https://github.com/auyer/steganography) ☆`353`
-- Pure Go WebP encoder and decoder: lossy, lossless and alpha [kolesa-team/go-webp](https://github.com/kolesa-team/go-webp) ☆`320`
-- Go library for encoding glTF 2.0 files [qmuntal/gltf](https://github.com/qmuntal/gltf) ☆`290`
-- Open source image CDN. [Pixboost/transformimgs](https://github.com/Pixboost/transformimgs) ☆`293`
-- Go binding for the cairo graphics library [ungerik/go-cairo](https://github.com/ungerik/go-cairo) ☆`152`
-- An avatar generator for Go. [aofei/cameron](https://github.com/aofei/cameron) ☆`131`
-- Zero-dependency QR Code generator and decoder for Go [piglig/go-qr](https://github.com/piglig/go-qr) ☆`71`
+- Calls OpenCV 4 for computer vision [hybridgroup/gocv](https://github.com/hybridgroup/gocv) ☆`7,521`
+- Processes images in parallel, in pure Go [anthonynsimon/bild](https://github.com/anthonynsimon/bild) ☆`4,223`
+- Resizes and transforms images through an HTTP server [cshum/imagor](https://github.com/cshum/imagor) ☆`4,071`
+- Resizes images in front of your own storage [thoas/picfit](https://github.com/thoas/picfit) ☆`2,340`
+- Calls ImageMagick through the MagickWand C API [gographics/imagick](https://github.com/gographics/imagick) ☆`1,878`
+- Draws vector graphics to SVG, PDF, and raster images [tdewolff/canvas](https://github.com/tdewolff/canvas) ☆`1,852`
+- Resizes and processes images through libvips [davidbyttow/govips](https://github.com/davidbyttow/govips) ☆`1,684`
+- Draws a QR code from version 1 through 40 [yeqown/go-qrcode](https://github.com/yeqown/go-qrcode) ☆`869`
+- Encodes lossless WebP without libwebp [HugoSmits86/nativewebp](https://github.com/HugoSmits86/nativewebp) ☆`461`
+- Hides a file in an image and reads it back [auyer/steganography](https://github.com/auyer/steganography) ☆`353`
+- Encodes and decodes lossy and lossless WebP, with no cgo [kolesa-team/go-webp](https://github.com/kolesa-team/go-webp) ☆`320`
+- Reads and writes glTF and GLB files [qmuntal/gltf](https://github.com/qmuntal/gltf) ☆`290`
+- Transforms images over HTTP, including WebP and AVIF [Pixboost/transformimgs](https://github.com/Pixboost/transformimgs) ☆`293`
+- Draws with cairo and can use a Go image [ungerik/go-cairo](https://github.com/ungerik/go-cairo) ☆`152`
+- Draws GitHub-style identicon avatars [aofei/cameron](https://github.com/aofei/cameron) ☆`131`
+- Encodes, styles, and decodes a QR code [piglig/go-qr](https://github.com/piglig/go-qr) ☆`71`
 
 <a id="audio--video--video"></a>
 **Video**
 
-- Golang ffmpeg and libav C bindings [asticode/go-astiav](https://github.com/asticode/go-astiav) ☆`752`
-- Manipulate subtitles in Go [asticode/go-astisub](https://github.com/asticode/go-astisub) ☆`728`
-- MP4/ISOBMFF tools and library [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) ☆`670`
-- Demux and mux MPEG Transport Streams (.ts) natively in GO [asticode/go-astits](https://github.com/asticode/go-astits) ☆`619`
-- Go bindings for libVLC [adrg/libvlc-go](https://github.com/adrg/libvlc-go) ☆`509`
-- HLS m3u8 library in Go [Eyevinn/hls-m3u8](https://github.com/Eyevinn/hls-m3u8) ☆`74`
-- Video surveillance with motion detection [jonoton/scout](https://github.com/jonoton/scout) ☆`30`
-- MPEG-DASH manifest library [unki2aut/go-mpd](https://github.com/unki2aut/go-mpd) ☆`32`
+- Calls FFmpeg through Go bindings for n9.0 [asticode/go-astiav](https://github.com/asticode/go-astiav) ☆`752`
+- Reads and writes SRT, WebVTT, ASS, and TTML subtitles [asticode/go-astisub](https://github.com/asticode/go-astisub) ☆`728`
+- Parses and writes fragmented and progressive MP4 files [Eyevinn/mp4ff](https://github.com/Eyevinn/mp4ff) ☆`670`
+- Demuxes and muxes MPEG transport streams [asticode/go-astits](https://github.com/asticode/go-astits) ☆`619`
+- Plays media through libVLC [adrg/libvlc-go](https://github.com/adrg/libvlc-go) ☆`509`
+- Parses and writes HLS m3u8 playlists [Eyevinn/hls-m3u8](https://github.com/Eyevinn/hls-m3u8) ☆`74`
+- Watches IP cameras and records when it sees a person or a car [jonoton/scout](https://github.com/jonoton/scout) ☆`30`
+- Parses and writes MPEG-DASH manifests [unki2aut/go-mpd](https://github.com/unki2aut/go-mpd) ☆`32`
 ## Auth
 
 
 <a id="auth--authentication"></a>
 **Authentication**
 
-- OAuth2 and OpenID Connect server [ory/hydra](https://github.com/ory/hydra) ☆`17,703`
-- Identity and access management server [casdoor/casdoor](https://github.com/casdoor/casdoor) ☆`15,035`
-- Go implementation of JSON Web Tokens (JWT). [golang-jwt/jwt](https://github.com/golang-jwt/jwt) ☆`9,286`
-- Multi-provider authentication [markbates/goth](https://github.com/markbates/goth) ☆`6,629`
-- Go OAuth2 [golang/oauth2](https://github.com/golang/oauth2) ☆`5,910`
-- The boss of http auth. [aarondl/authboss](https://github.com/aarondl/authboss) ☆`4,203`
-- HTTP Session Management for Go [alexedwards/scs](https://github.com/alexedwards/scs) ☆`2,648`
-- Complete JWx implementation [lestrrat-go/jwx](https://github.com/lestrrat-go/jwx) ☆`2,450`
+- Serves OAuth 2.0 and OpenID Connect, and uses your login app [ory/hydra](https://github.com/ory/hydra) ☆`17,703`
+- Signs users in through OAuth, OIDC, SAML, and LDAP [casdoor/casdoor](https://github.com/casdoor/casdoor) ☆`15,035`
+- Creates and checks JSON Web Tokens [golang-jwt/jwt](https://github.com/golang-jwt/jwt) ☆`9,286`
+- Signs a web app in through many OAuth providers [markbates/goth](https://github.com/markbates/goth) ☆`6,629`
+- Acts as an OAuth 2.0 client [golang/oauth2](https://github.com/golang/oauth2) ☆`5,910`
+- Adds modular login and account features to a web app [aarondl/authboss](https://github.com/aarondl/authboss) ☆`4,203`
+- Loads and saves HTTP session data in middleware [alexedwards/scs](https://github.com/alexedwards/scs) ☆`2,648`
+- Signs, encrypts, and checks JOSE tokens, including JWT [lestrrat-go/jwx](https://github.com/lestrrat-go/jwx) ☆`2,450`
 - Golang OAuth2 server library [openshift/osin](https://github.com/openshift/osin) ☆`1,935`
 - Go login handlers for authentication providers (OAuth1, OAuth2) [dghubble/gologin](https://github.com/dghubble/gologin) ☆`1,957`
 - OpenID Connect client and server [zitadel/oidc](https://github.com/zitadel/oidc) ☆`1,930`
@@ -1875,7 +1875,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Run LLMs locally [ollama/ollama](https://github.com/ollama/ollama) ☆`189,307`
+1. Runs open models on your machine, or through its cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`189,307`
 1. Production-Grade Container Scheduling and Management [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ☆`128,946`
 1. Reverse proxy for a server behind NAT [fatedier/frp](https://github.com/fatedier/frp) ☆`111,041`
 1. Open Source Continuous File Synchronization [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,350`
@@ -1896,7 +1896,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 1. The lazier way to manage everything docker [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) ☆`53,574`
 1. Distributed key-value store [etcd-io/etcd](https://github.com/etcd-io/etcd) ☆`52,700`
 1. Go implementation of the Ethereum protocol [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) ☆`51,505`
-1. Local OpenAI alternative [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,719`
+1. Runs open models for chat, images, and speech on your machines [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,719`
 1. GitHub’s official command line tool [cli/cli](https://github.com/cli/cli) ☆`47,546`
 1. Cloud-native vector database [milvus-io/milvus](https://github.com/milvus-io/milvus) ☆`46,819`
 1. Self-hosted control server for Tailscale [juanfont/headscale](https://github.com/juanfont/headscale) ☆`46,506`
@@ -1972,7 +1972,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 1. Go compiler for microcontrollers [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) ☆`18,190`
 1. Lightweight distributed SQLite [rqlite/rqlite](https://github.com/rqlite/rqlite) ☆`17,996`
 1. Collects metrics, logs, and events [influxdata/telegraf](https://github.com/influxdata/telegraf) ☆`17,938`
-1. OAuth2 and OpenID Connect server [ory/hydra](https://github.com/ory/hydra) ☆`17,703`
+1. Serves OAuth 2.0 and OpenID Connect, and uses your login app [ory/hydra](https://github.com/ory/hydra) ☆`17,703`
 1. An entity framework for Go [ent/ent](https://github.com/ent/ent) ☆`17,247`
 1. IPFS daemon with CLI, HTTP gateway, and RPC [ipfs/kubo](https://github.com/ipfs/kubo) ☆`17,199`
 
