@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-go?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-1,125-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-go?color=blue)](https://github.com/abordage/awesome-go/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-6,522,492-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-6,522,505-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-go)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -753,7 +753,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 
 - Pulumi - Infrastructure as Code in any programming language [pulumi/pulumi](https://github.com/pulumi/pulumi) ☆`25,991`
 - Access gateway for servers, Kubernetes, and databases [gravitational/teleport](https://github.com/gravitational/teleport) ☆`21,184`
-- Build machine images from config [hashicorp/packer](https://github.com/hashicorp/packer) ☆`15,846`
+- Build machine images from config [hashicorp/packer](https://github.com/hashicorp/packer) ☆`15,849`
 - Pomerium is an identity and context-aware access proxy. [pomerium/pomerium](https://github.com/pomerium/pomerium) ☆`5,140`
 - Parallel S3 and local filesystem execution tool. [peak/s5cmd](https://github.com/peak/s5cmd) ☆`4,252`
 - Aptly - Debian repository management tool [aptly-dev/aptly](https://github.com/aptly-dev/aptly) ☆`2,894`
@@ -1332,9 +1332,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 
 - Assertions and mocks for testing [stretchr/testify](https://github.com/stretchr/testify) ☆`26,264`
 - API testing with auto mocks [keploy/keploy](https://github.com/keploy/keploy) ☆`20,185`
-- TCP proxy for chaos testing [Shopify/toxiproxy](https://github.com/Shopify/toxiproxy) ☆`12,582`
+- TCP proxy for chaos testing [Shopify/toxiproxy](https://github.com/Shopify/toxiproxy) ☆`12,589`
 - Docker containers for integration tests [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) ☆`5,063`
-- Package for comparing Go values in tests [google/go-cmp](https://github.com/google/go-cmp) ☆`4,686`
+- Package for comparing Go values in tests [google/go-cmp](https://github.com/google/go-cmp) ☆`4,685`
 - Cucumber for golang [cucumber/godog](https://github.com/cucumber/godog) ☆`2,698`
 - End-to-end HTTP and REST API testing for Go. [gavv/httpexpect](https://github.com/gavv/httpexpect) ☆`2,722`
 - Test with ephemeral Docker containers [orlangure/gnomock](https://github.com/orlangure/gnomock) ☆`1,486`
@@ -1680,7 +1680,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="utilities--resilience--retry"></a>
 **Resilience & Retry**
 
-- Simple retry mechanism [avast/retry-go](https://github.com/avast/retry-go) ☆`2,961`
+- Simple retry mechanism [avast/retry-go](https://github.com/avast/retry-go) ☆`2,965`
 - Resiliency patterns for golang [eapache/go-resiliency](https://github.com/eapache/go-resiliency) ☆`2,370`
 - Fault tolerance patterns [failsafe-go/failsafe-go](https://github.com/failsafe-go/failsafe-go) ☆`2,270`
 - Hystrix-like circuit breaker [cep21/circuit](https://github.com/cep21/circuit) ☆`815`
@@ -1995,6 +1995,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 - [GolangUA/gopher-logos](https://github.com/GolangUA/gopher-logos) — adorable gopher logos
 - [egonelbre/gophers](https://github.com/egonelbre/gophers) — gophers artwork
 - [scraly/gophers](https://github.com/scraly/gophers) — Gopher artwork (Golang mascot)
+
+## Related
+
+- [awesome-mcp](https://github.com/abordage/awesome-mcp) - MCP servers, clients, and frameworks worth wiring up
 
 ## Contributing
 
