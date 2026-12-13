@@ -172,7 +172,7 @@ categories:
             description: "Serves OAuth 2.0 and OpenID Connect, and uses your login app"
       - name: Authorization
         repos:
-          - url: https://github.com/casbin/casbin
+          - url: https://github.com/apache/casbin
             description: Authorization library for Go
           - url: https://github.com/ory/keto
             description: Customizable permission server
@@ -216,7 +216,7 @@ categories:
             description: ASCII line graphs in terminal
           - url: https://github.com/logrusorgru/aurora
             description: ANSI colors for Printf
-          - url: https://github.com/Delta456/box-cli-maker
+          - url: https://github.com/box-cli-maker/box-cli-maker
           - url: https://github.com/Evertras/bubble-table
             description: Table component for Bubble Tea
           - url: https://github.com/charmbracelet/bubbles
@@ -629,7 +629,7 @@ categories:
             description: Columnar in-memory store
           - url: https://github.com/CovenantSQL/CovenantSQL
           - url: https://github.com/dgraph-io/dgraph
-          - url: https://github.com/DiceDB/dice
+          - url: https://github.com/dicedb/dicedb
             description: Low-latency key/value engine on Valkey with storage tiers
           - url: https://github.com/dolthub/dolt
           - url: https://github.com/hdt3213/godis
@@ -1002,7 +1002,7 @@ categories:
           - url: https://github.com/ipfs/kubo
             description: IPFS daemon with CLI, HTTP gateway, and RPC
           - url: https://github.com/lightningnetwork/lnd
-          - url: https://github.com/gagliardetto/solana-go
+          - url: https://github.com/solana-foundation/solana-go
           - url: https://github.com/hyperledger/fabric
             description: "Permissioned distributed ledger"
       - name: Financial
@@ -1032,7 +1032,7 @@ categories:
           - url: https://github.com/plutov/paypal
           - url: https://github.com/stripe/stripe-go
             description: Stripe API library for Go
-          - url: https://github.com/brunomvsouza/ynab.go
+          - url: https://github.com/brunovenceslau/ynab.go
             description: Client for YNAB API
   - name: GUI & Desktop
     subcategories:
@@ -1218,7 +1218,7 @@ categories:
       - name: DNS
         repos:
           - url: https://github.com/miekg/dns
-          - url: https://github.com/mosajjal/dnsmonster
+          - url: https://github.com/FenkoHQ/dnsmonster
           - url: https://github.com/joeig/go-powerdns
           - url: https://github.com/hashicorp/mdns
           - url: https://github.com/semihalev/sdns
@@ -1273,7 +1273,7 @@ categories:
           - url: https://github.com/gojek/heimdall
           - url: https://github.com/imroc/req
           - url: https://github.com/monaco-io/request
-          - url: https://github.com/earthboundkid/requests
+          - url: https://github.com/gophertools/requests
           - url: https://github.com/go-resty/resty
           - url: https://github.com/dghubble/sling
           - url: https://github.com/bogdanfinn/tls-client
@@ -1401,8 +1401,6 @@ categories:
             description: high performance net library for game server
           - url: https://github.com/xtaci/kcp-go
             description: "Reliable UDP library for Go, with error correction"
-          - url: https://github.com/xtaci/kcptun
-            description: Quantum-safe secure tunnel
           - url: https://github.com/lesismal/nbio
             description: High-performance network library
           - url: https://github.com/cloudwego/netpoll
@@ -1410,7 +1408,7 @@ categories:
       - name: VPN & Tunneling
         repos:
           - url: https://github.com/cloudflare/cloudflared
-          - url: https://github.com/yosebyte/nodepass
+          - url: https://github.com/NodePassProject/nodepass
             description: Secure TCP/UDP tunneling with TLS
           - url: https://github.com/xjasonlyu/tun2socks
             description: TUN to SOCKS proxy
@@ -1453,7 +1451,7 @@ categories:
           - url: https://github.com/jcuga/golongpoll
           - url: https://github.com/Terry-Mao/gopush-cluster
           - url: https://github.com/appleboy/gorush
-          - url: https://github.com/SchwarzIT/hypermatch
+          - url: https://github.com/SchwarzDigits/hypermatch
             description: High-performance rule matching
           - url: https://github.com/RichardKnop/machinery
             description: Async task queue with message passing
@@ -1608,7 +1606,7 @@ categories:
         repos:
           - url: https://github.com/cossacklabs/acra
             description: Database security proxy
-          - url: https://github.com/mariocandela/beelzebub
+          - url: https://github.com/beelzebub-labs/beelzebub
             description: AI-powered honeypot framework
           - url: https://github.com/Ullaakut/cameradar
           - url: https://github.com/corazawaf/coraza
@@ -1661,7 +1659,7 @@ categories:
           - url: https://github.com/sqs/goreturns
           - url: https://github.com/shurcooL/gostatus
             description: Show status of Go repositories
-          - url: https://github.com/mgechev/revive
+          - url: https://github.com/revive-lint/revive
             description: Fast, extensible Go linter
           - url: https://github.com/Antonboom/testifylint
             description: Linter for testify usage
@@ -1733,7 +1731,7 @@ categories:
             description: Chrome DevTools Protocol bindings
           - url: https://github.com/chromedp/chromedp
             description: Chrome DevTools Protocol driver
-          - url: https://github.com/playwright-community/playwright-go
+          - url: https://github.com/mxschmitt/playwright-go
             description: Browser automation for Chromium, Firefox, WebKit
           - url: https://github.com/go-rod/rod
             description: Chrome DevTools driver for scraping
@@ -1959,7 +1957,7 @@ categories:
       - name: Other APIs
         repos:
           - url: https://github.com/Kachit/appstore-sdk-go
-          - url: https://github.com/OTA-Insight/bqwriter
+          - url: https://github.com/lighthouse-intelligence/bqwriter
           - url: https://github.com/rinchsan/device-check-go
             description: iOS DeviceCheck SDK for Go
           - url: https://github.com/Kachit/dusupay-sdk-go
@@ -2014,7 +2012,7 @@ categories:
             description: Explore Docker image layers
           - url: https://github.com/junegunn/fzf
             description: Command-line fuzzy finder
-          - url: https://github.com/knbr13/gitcs
+          - url: https://github.com/hrtsegv/gitcs
             description: Git contributions graph generator
           - url: https://github.com/hedhyw/json-log-viewer
             description: Interactive JSON log viewer
@@ -2560,7 +2558,7 @@ categories:
           - url: https://github.com/clubpay/ronykit
           - url: https://github.com/gookit/rux
             description: Simple and fast web framework
-          - url: https://github.com/templui/templui
+          - url: https://github.com/axadrn/shadcn-templ
             description: UI components for Templ
           - url: https://github.com/uadmin/uadmin
           - url: https://github.com/ankorstore/yokai
@@ -2570,7 +2568,7 @@ categories:
           - url: https://github.com/apache/dubbo-go
           - url: https://github.com/yaitoo/xun
             description: Web framework on html/template
-          - url: https://github.com/go-spring/spring-core
+          - url: https://github.com/go-spring-rip/spring-core
             description: Spring-inspired framework for Go
           - url: https://github.com/jivegroup/gfly
           - url: https://github.com/wellington/go-libsass
@@ -2610,7 +2608,7 @@ categories:
         repos:
           - url: https://github.com/cadence-workflow/cadence-go-client
             description: Cadence workflow client for Go
-          - url: https://github.com/dagu-org/dagu
+          - url: https://github.com/dagucloud/dagu
             description: Workflow engine with Web UI
           - url: https://github.com/rhosocial/go-dag
             description: DAG-based workflow framework
