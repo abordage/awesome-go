@@ -12,6 +12,8 @@ categories:
             description: OpenAI GPT client library
           - url: https://github.com/wit-ai/wit-go
             description: "Calls the wit.ai HTTP API"
+          - url: https://github.com/magichourhq/magic-hour-go
+            description: "Calls the Magic Hour API for AI video, image, and audio"
       - name: Artificial Intelligence
         repos:
           - url: https://github.com/philippgille/chromem-go
