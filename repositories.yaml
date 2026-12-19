@@ -1317,6 +1317,10 @@ categories:
           - url: https://github.com/42Atomys/webhooked
           - url: https://github.com/webhookx-io/webhookx
           - url: https://github.com/msoap/shell2http
+          - url: https://github.com/irvinlim/apple-health-ingester
+            description: "Stores Health Auto Export uploads in files or InfluxDB"
+          - url: https://github.com/soma-intelligence/open-health-sync
+            description: "Self-hosted aggregator for health platforms"
       - name: Network Utilities
         repos:
           - url: https://github.com/gaissmai/bart
@@ -2041,6 +2045,8 @@ categories:
           - url: https://github.com/gohugoio/hugo
           - url: https://github.com/charmbracelet/gum
           - url: https://github.com/wtfutil/wtf
+          - url: https://github.com/BRO3886/healthsync
+            description: "Parses Health exports into local SQLite"
       - name: Data Conversion
         repos:
           - url: https://github.com/shockerli/cvt
