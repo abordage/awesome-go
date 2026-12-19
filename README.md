@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-go?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-1,123-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-1,122-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-go?color=blue)](https://github.com/abordage/awesome-go/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-6,524,598-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-6,522,920-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-go)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -188,10 +188,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="ai--machine-learning--artificial-intelligence"></a>
 **Artificial Intelligence**
 
-- Runs open models on your machine, or through its cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`190,671`
-- Runs open models for chat, images, and speech on your machines [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,963`
-- Routes one OpenAI-style API to many model providers [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,542`
-- Builds LLM apps in Go from chains, tools, and models [tmc/langchaingo](https://github.com/tmc/langchaingo) ☆`9,832`
+- Runs open models on your machine, or through its cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`190,600`
+- Runs open models for chat, images, and speech on your machines [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,946`
+- Routes one OpenAI-style API to many model providers [maximhq/bifrost](https://github.com/maximhq/bifrost) ☆`10,536`
+- Builds LLM apps in Go from chains, tools, and models [tmc/langchaingo](https://github.com/tmc/langchaingo) ☆`9,829`
 - Stores embeddings in the process, with no separate database [philippgille/chromem-go](https://github.com/philippgille/chromem-go) ☆`1,080`
 - Finds and calls UTCP tools from one client [universal-tool-calling-protocol/go-utcp](https://github.com/universal-tool-calling-protocol/go-utcp) ☆`140`
 - Picks an Ollama server and fails over when one is down [presbrey/ollamafarm](https://github.com/presbrey/ollamafarm) ☆`104`
@@ -199,17 +199,17 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="ai--machine-learning--machine-learning"></a>
 **Machine Learning**
 
-- Trains and runs models in Go, with GPU math [gomlx/gomlx](https://github.com/gomlx/gomlx) ☆`1,717`
+- Trains and runs models in Go, with GPU math [gomlx/gomlx](https://github.com/gomlx/gomlx) ☆`1,715`
 - Classifies text with a naive Bayes model [jbrukh/bayesian](https://github.com/jbrukh/bayesian) ☆`815`
 - Runs ONNX transformer pipelines for text, vision, and audio [knights-analytics/hugot](https://github.com/knights-analytics/hugot) ☆`672`
-- Trains a small feed-forward network on the CPU [patrikeh/go-deep](https://github.com/patrikeh/go-deep) ☆`558`
+- Trains a small feed-forward network on the CPU [patrikeh/go-deep](https://github.com/patrikeh/go-deep) ☆`557`
 ## Audio & Video
 
 
 <a id="audio--video--audio"></a>
 **Audio**
 
-- Plays sound from memory or a stream, with no Cgo [ebitengine/oto](https://github.com/ebitengine/oto) ☆`1,993`
+- Plays sound from memory or a stream, with no Cgo [ebitengine/oto](https://github.com/ebitengine/oto) ☆`1,997`
 - Plays and records audio through PortAudio [gordonklaus/portaudio](https://github.com/gordonklaus/portaudio) ☆`845`
 - Plays and captures audio through miniaudio [gen2brain/malgo](https://github.com/gen2brain/malgo) ☆`442`
 - Reads FLAC streams, frames, and metadata [mewkiz/flac](https://github.com/mewkiz/flac) ☆`368`
@@ -219,7 +219,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **Images**
 
 - Calls OpenCV 4 for computer vision [hybridgroup/gocv](https://github.com/hybridgroup/gocv) ☆`7,525`
-- Processes images in parallel, in pure Go [anthonynsimon/bild](https://github.com/anthonynsimon/bild) ☆`4,221`
+- Processes images in parallel, in pure Go [anthonynsimon/bild](https://github.com/anthonynsimon/bild) ☆`4,222`
 - Resizes and transforms images through an HTTP server [cshum/imagor](https://github.com/cshum/imagor) ☆`4,081`
 - Resizes images in front of your own storage [thoas/picfit](https://github.com/thoas/picfit) ☆`2,341`
 - Calls ImageMagick through the MagickWand C API [gographics/imagick](https://github.com/gographics/imagick) ☆`1,878`
@@ -252,17 +252,17 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="auth--authentication"></a>
 **Authentication**
 
-- Serves OAuth 2.0 and OpenID Connect, and uses your login app [ory/hydra](https://github.com/ory/hydra) ☆`17,732`
+- Serves OAuth 2.0 and OpenID Connect, and uses your login app [ory/hydra](https://github.com/ory/hydra) ☆`17,733`
 - Signs users in through OAuth, OIDC, SAML, and LDAP [casdoor/casdoor](https://github.com/casdoor/casdoor) ☆`15,125`
-- Creates and checks JSON Web Tokens [golang-jwt/jwt](https://github.com/golang-jwt/jwt) ☆`9,290`
+- Creates and checks JSON Web Tokens [golang-jwt/jwt](https://github.com/golang-jwt/jwt) ☆`9,291`
 - Signs a web app in through many OAuth providers [markbates/goth](https://github.com/markbates/goth) ☆`6,634`
-- Acts as an OAuth 2.0 client [golang/oauth2](https://github.com/golang/oauth2) ☆`5,910`
+- Acts as an OAuth 2.0 client [golang/oauth2](https://github.com/golang/oauth2) ☆`5,911`
 - Adds modular login and account features to a web app [aarondl/authboss](https://github.com/aarondl/authboss) ☆`4,204`
-- Loads and saves HTTP session data in middleware [alexedwards/scs](https://github.com/alexedwards/scs) ☆`2,649`
+- Loads and saves HTTP session data in middleware [alexedwards/scs](https://github.com/alexedwards/scs) ☆`2,650`
 - Signs, encrypts, and checks JOSE tokens, including JWT [lestrrat-go/jwx](https://github.com/lestrrat-go/jwx) ☆`2,452`
-- Golang OAuth2 server library [openshift/osin](https://github.com/openshift/osin) ☆`1,937`
-- Go login handlers for authentication providers (OAuth1, OAuth2) [dghubble/gologin](https://github.com/dghubble/gologin) ☆`1,960`
-- OpenID Connect client and server [zitadel/oidc](https://github.com/zitadel/oidc) ☆`1,935`
+- Golang OAuth2 server library [openshift/osin](https://github.com/openshift/osin) ☆`1,940`
+- Go login handlers for authentication providers (OAuth1, OAuth2) [dghubble/gologin](https://github.com/dghubble/gologin) ☆`1,964`
+- OpenID Connect client and server [zitadel/oidc](https://github.com/zitadel/oidc) ☆`1,939`
 - An implementation of JOSE standards (JWE, JWS, JWT) in Go [go-jose/go-jose](https://github.com/go-jose/go-jose) ☆`560`
 - Jeff provides the simplest way to manage web sessions in Go. [abraithwaite/jeff](https://github.com/abraithwaite/jeff) ☆`270`
 - Goiabada is an OAuth2 / OpenID Connect server written in Go. [leodip/goiabada](https://github.com/leodip/goiabada) ☆`206`
@@ -274,17 +274,17 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="auth--authorization"></a>
 **Authorization**
 
-- Authorization library for Go [apache/casbin](https://github.com/apache/casbin) ☆`20,557`
-- Fine-grained authorization server [openfga/openfga](https://github.com/openfga/openfga) ☆`6,294`
+- Authorization library for Go [apache/casbin](https://github.com/apache/casbin) ☆`20,561`
+- Fine-grained authorization server [openfga/openfga](https://github.com/openfga/openfga) ☆`6,293`
 - Customizable permission server [ory/keto](https://github.com/ory/keto) ☆`5,426`
-- Open core authorization layer [cerbos/cerbos](https://github.com/cerbos/cerbos) ☆`4,695`
+- Open core authorization layer [cerbos/cerbos](https://github.com/cerbos/cerbos) ☆`4,694`
 ## Bots & Chat
 
 
 <a id="bots--chat--bot-frameworks"></a>
 **Bot Frameworks**
 
-- Telebot is a Telegram bot framework in Go. [tucnak/telebot](https://github.com/tucnak/telebot) ☆`4,655`
+- Telebot is a Telegram bot framework in Go. [tucnak/telebot](https://github.com/tucnak/telebot) ☆`4,656`
 - Telegram Bot API Go framework [go-telegram/bot](https://github.com/go-telegram/bot) ☆`1,907`
 - Telegram Bot API library for Go [mymmrac/telego](https://github.com/mymmrac/telego) ☆`1,086`
 - A Golang library and framework for the Discord API. [diamondburned/arikawa](https://github.com/diamondburned/arikawa) ☆`613`
@@ -297,7 +297,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="bots--chat--chat-apis"></a>
 **Chat APIs**
 
-- (Golang) Go bindings for Discord [bwmarrin/discordgo](https://github.com/bwmarrin/discordgo) ☆`5,999`
+- (Golang) Go bindings for Discord [bwmarrin/discordgo](https://github.com/bwmarrin/discordgo) ☆`5,998`
 - Slack API in Go [slack-go/slack](https://github.com/slack-go/slack) ☆`4,981`
 - A Facebook Graph API SDK For Go. [huandu/facebook](https://github.com/huandu/facebook) ☆`1,495`
 - Lark/Feishu Open API SDK [chyroc/lark](https://github.com/chyroc/lark) ☆`477`
@@ -309,17 +309,17 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="cli--terminal--advanced-console-uis"></a>
 **Advanced Console UIs**
 
-- A powerful little TUI framework [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) ☆`46,120`
-- Terminal JSON viewer & processor [antonmedv/fx](https://github.com/antonmedv/fx) ☆`20,750`
-- Golang terminal dashboard [gizak/termui](https://github.com/gizak/termui) ☆`13,594`
-- Style definitions for nice terminal layouts [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) ☆`12,164`
+- A powerful little TUI framework [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) ☆`46,118`
+- Terminal JSON viewer & processor [antonmedv/fx](https://github.com/antonmedv/fx) ☆`20,753`
+- Golang terminal dashboard [gizak/termui](https://github.com/gizak/termui) ☆`13,595`
+- Style definitions for nice terminal layouts [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss) ☆`12,160`
 - Minimalist Go package aimed at creating Console User Interfaces. [jroimartin/gocui](https://github.com/jroimartin/gocui) ☆`10,626`
 - TUI components for Bubble Tea [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) ☆`9,120`
-- Modern terminal output library [pterm/pterm](https://github.com/pterm/pterm) ☆`5,574`
-- Interactive prompts for Go [c-bata/go-prompt](https://github.com/c-bata/go-prompt) ☆`5,497`
+- Modern terminal output library [pterm/pterm](https://github.com/pterm/pterm) ☆`5,575`
+- Interactive prompts for Go [c-bata/go-prompt](https://github.com/c-bata/go-prompt) ☆`5,498`
 - Thread-safe progress bar [schollz/progressbar](https://github.com/schollz/progressbar) ☆`4,706`
 - ASCII line graphs in terminal [guptarohit/asciigraph](https://github.com/guptarohit/asciigraph) ☆`3,111`
-- Terminal-based dashboard [mum4k/termdash](https://github.com/mum4k/termdash) ☆`3,047`
+- Terminal-based dashboard [mum4k/termdash](https://github.com/mum4k/termdash) ☆`3,046`
 - Terminal spinner indicators [briandowns/spinner](https://github.com/briandowns/spinner) ☆`2,536`
 - Multi progress bar [vbauerster/mpb](https://github.com/vbauerster/mpb) ☆`2,512`
 - Terminal color support [muesli/termenv](https://github.com/muesli/termenv) ☆`2,032`
@@ -334,16 +334,16 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="cli--terminal--standard-cli"></a>
 **Standard CLI**
 
-- A Commander for modern Go CLI interactions [spf13/cobra](https://github.com/spf13/cobra) ☆`44,965`
-- Fast CLI framework for Go [urfave/cli](https://github.com/urfave/cli) ☆`24,337`
-- Scripting shell for Go [elves/elvish](https://github.com/elves/elvish) ☆`6,402`
+- A Commander for modern Go CLI interactions [spf13/cobra](https://github.com/spf13/cobra) ☆`44,967`
+- Fast CLI framework for Go [urfave/cli](https://github.com/urfave/cli) ☆`24,339`
+- Scripting shell for Go [elves/elvish](https://github.com/elves/elvish) ☆`6,403`
 - Command-line notebook [dnote/dnote](https://github.com/dnote/dnote) ☆`3,109`
 - POSIX/GNU-style flags [spf13/pflag](https://github.com/spf13/pflag) ☆`2,790`
 - Command-line option parser [jessevdk/go-flags](https://github.com/jessevdk/go-flags) ☆`2,693`
 - Struct-based argument parsing [alexflint/go-arg](https://github.com/alexflint/go-arg) ☆`2,301`
 - Multi-shell completion binary [carapace-sh/carapace-bin](https://github.com/carapace-sh/carapace-bin) ☆`2,042`
 - Build and run unikernels [nanovms/ops](https://github.com/nanovms/ops) ☆`1,537`
-- Multi-shell completion library [carapace-sh/carapace](https://github.com/carapace-sh/carapace) ☆`1,518`
+- Multi-shell completion library [carapace-sh/carapace](https://github.com/carapace-sh/carapace) ☆`1,517`
 - Pure Go line editor with history, inspired by linenoise [peterh/liner](https://github.com/peterh/liner) ☆`1,101`
 - Generate ASCII tree from Markdown [ddddddO/gtree](https://github.com/ddddddO/gtree) ☆`366`
 - Shell library with inputrc [reeflective/readline](https://github.com/reeflective/readline) ☆`154`
@@ -362,14 +362,14 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **Actor Model**
 
 - Ultra fast distributed actors for Go [asynkron/protoactor-go](https://github.com/asynkron/protoactor-go) ☆`5,526`
-- Actor framework with network transparency [ergo-services/ergo](https://github.com/ergo-services/ergo) ☆`4,718`
+- Actor framework with network transparency [ergo-services/ergo](https://github.com/ergo-services/ergo) ☆`4,719`
 - Blazingly fast and light-weight Actor engine written in Golang [anthdm/hollywood](https://github.com/anthdm/hollywood) ☆`2,352`
 - Distributed actor framework [Tochemey/goakt](https://github.com/Tochemey/goakt) ☆`398`
 
 <a id="concurrency--goroutines"></a>
 **Goroutines**
 
-- Ants is the most powerful and reliable pooling solution for Go. [panjf2000/ants](https://github.com/panjf2000/ants) ☆`14,523`
+- Ants is the most powerful and reliable pooling solution for Go. [panjf2000/ants](https://github.com/panjf2000/ants) ☆`14,525`
 - Resque-compatible background worker [benmanns/goworker](https://github.com/benmanns/goworker) ☆`2,846`
 - High-performance worker pool [alitto/pond](https://github.com/alitto/pond) ☆`2,205`
 - Channel-based concurrency toolkit [destel/rill](https://github.com/destel/rill) ☆`1,898`
@@ -389,14 +389,14 @@ Go libraries, tools, and applications from the community. This awesome list is a
 - SQL-based stream processing for IoT [rulego/streamsql](https://github.com/rulego/streamsql) ☆`66`
 ## Configuration
 
-- Go configuration with fangs [spf13/viper](https://github.com/spf13/viper) ☆`30,608`
+- Go configuration with fangs [spf13/viper](https://github.com/spf13/viper) ☆`30,613`
 - Parse environment variables to structs [caarlos0/env](https://github.com/caarlos0/env) ☆`6,368`
 - Lightweight config management [knadh/koanf](https://github.com/knadh/koanf) ☆`4,258`
 - Command-line parser for Go [alecthomas/kong](https://github.com/alecthomas/kong) ☆`3,221`
 - XDG Base Directory implementation [adrg/xdg](https://github.com/adrg/xdg) ☆`1,036`
 - Simple config loader [cristalhq/aconfig](https://github.com/cristalhq/aconfig) ☆`658`
 - Config management with formats [gookit/config](https://github.com/gookit/config) ☆`584`
-- Simplest config loader for Go [nil-go/konf](https://github.com/nil-go/konf) ☆`398`
+- Simplest config loader for Go [nil-go/konf](https://github.com/nil-go/konf) ☆`397`
 - Hjson for Go [hjson/hjson-go](https://github.com/hjson/hjson-go) ☆`360`
 - Env config library [vrischmann/envconfig](https://github.com/vrischmann/envconfig) ☆`250`
 - Zero-effort config management [chaindead/zerocfg](https://github.com/chaindead/zerocfg) ☆`201`
@@ -418,10 +418,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="data-formats--json"></a>
 **JSON**
 
-- Fast JSON value extraction [tidwall/gjson](https://github.com/tidwall/gjson) ☆`15,580`
-- A blazingly fast JSON serializing & deserializing library [bytedance/sonic](https://github.com/bytedance/sonic) ☆`9,688`
+- Fast JSON value extraction [tidwall/gjson](https://github.com/tidwall/gjson) ☆`15,581`
+- A blazingly fast JSON serializing & deserializing library [bytedance/sonic](https://github.com/bytedance/sonic) ☆`9,689`
 - Fast JSON parser for Go [valyala/fastjson](https://github.com/valyala/fastjson) ☆`2,468`
-- Optimized JSON for Go [ohler55/ojg](https://github.com/ohler55/ojg) ☆`958`
+- Optimized JSON for Go [ohler55/ojg](https://github.com/ohler55/ojg) ☆`957`
 - JSON Patch diff computation [wI2L/jsondiff](https://github.com/wI2L/jsondiff) ☆`633`
 - Unstructured JSON solution [Andrew-M-C/go.jsonvalue](https://github.com/Andrew-M-C/go.jsonvalue) ☆`201`
 - High-performance JSON iterator [romshark/jscan](https://github.com/romshark/jscan) ☆`101`
@@ -433,7 +433,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **Serialization**
 
 - Protocol buffers for Go [golang/protobuf](https://github.com/golang/protobuf) ☆`10,081`
-- Codec for msgpack, cbor, json [ugorji/go](https://github.com/ugorji/go) ☆`1,974`
+- Codec for msgpack, cbor, json [ugorji/go](https://github.com/ugorji/go) ☆`1,975`
 - CBOR codec with extensions [fxamacker/cbor](https://github.com/fxamacker/cbor) ☆`1,113`
 - Goavro is a library that encodes and decodes Avro data. [linkedin/goavro](https://github.com/linkedin/goavro) ☆`1,076`
 - CSV to struct mapping [jszwec/csvutil](https://github.com/jszwec/csvutil) ☆`1,035`
@@ -465,13 +465,13 @@ Go libraries, tools, and applications from the community. This awesome list is a
 
 - Thread-safe concurrent hash map [mhmtszr/concurrent-swiss-map](https://github.com/mhmtszr/concurrent-swiss-map) ☆`259`
 - A thread-safe concurrent map for go [lrita/cmap](https://github.com/lrita/cmap) ☆`104`
-- Generic map library for Go [goradd/maps](https://github.com/goradd/maps) ☆`53`
+- Generic map library for Go [goradd/maps](https://github.com/goradd/maps) ☆`54`
 - Python-like dictionaries for Go [srfrog/dict](https://github.com/srfrog/dict) ☆`47`
 
 <a id="data-structures--miscellaneous"></a>
 **Miscellaneous**
 
-- Performant, threadsafe data structures [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures) ☆`7,982`
+- Performant, threadsafe data structures [Workiva/go-datastructures](https://github.com/Workiva/go-datastructures) ☆`7,981`
 - Generic set type for Go [deckarep/golang-set](https://github.com/deckarep/golang-set) ☆`4,783`
 - Go package implementing bitsets [bits-and-blooms/bitset](https://github.com/bits-and-blooms/bitset) ☆`1,515`
 - Data structures modeled on C++ STL [liyue201/gostl](https://github.com/liyue201/gostl) ☆`1,147`
@@ -494,9 +494,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--caches"></a>
 **Caches**
 
-- A high performance memory-bound Go cache [dgraph-io/ristretto](https://github.com/dgraph-io/ristretto) ☆`7,021`
+- A high performance memory-bound Go cache [dgraph-io/ristretto](https://github.com/dgraph-io/ristretto) ☆`7,020`
 - Multi-store caching library [eko/gocache](https://github.com/eko/gocache) ☆`2,892`
-- A high performance caching library for Go [maypok86/otter](https://github.com/maypok86/otter) ☆`2,730`
+- A high performance caching library for Go [maypok86/otter](https://github.com/maypok86/otter) ☆`2,729`
 - Fast in-memory cache for Go [VictoriaMetrics/fastcache](https://github.com/VictoriaMetrics/fastcache) ☆`2,376`
 - An in-memory cache with item expiration and generics [jellydator/ttlcache](https://github.com/jellydator/ttlcache) ☆`1,323`
 - Caching with advanced concurrency [viccon/sturdyc](https://github.com/viccon/sturdyc) ☆`1,289`
@@ -511,12 +511,12 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--database-schema-migration"></a>
 **Database Schema Migration**
 
-- Database migrations. CLI and Golang library. [golang-migrate/migrate](https://github.com/golang-migrate/migrate) ☆`19,171`
-- Database DevSecOps platform [bytebase/bytebase](https://github.com/bytebase/bytebase) ☆`14,800`
-- A database migration tool. Supports SQL migrations and Go functions. [pressly/goose](https://github.com/pressly/goose) ☆`11,881`
+- Database migrations. CLI and Golang library. [golang-migrate/migrate](https://github.com/golang-migrate/migrate) ☆`19,174`
+- Database DevSecOps platform [bytebase/bytebase](https://github.com/bytebase/bytebase) ☆`14,798`
+- A database migration tool. Supports SQL migrations and Go functions. [pressly/goose](https://github.com/pressly/goose) ☆`11,880`
 - Declarative schema migrations with schema-as-code workflows [ariga/atlas](https://github.com/ariga/atlas) ☆`8,877`
-- A lightweight, framework-agnostic database migration tool. [amacneil/dbmate](https://github.com/amacneil/dbmate) ☆`7,600`
-- SQL schema migration tool for Go. [rubenv/sql-migrate](https://github.com/rubenv/sql-migrate) ☆`3,416`
+- A lightweight, framework-agnostic database migration tool. [amacneil/dbmate](https://github.com/amacneil/dbmate) ☆`7,598`
+- SQL schema migration tool for Go. [rubenv/sql-migrate](https://github.com/rubenv/sql-migrate) ☆`3,415`
 - Declarative pure-SQL schema management for MySQL and MariaDB [skeema/skeema](https://github.com/skeema/skeema) ☆`1,384`
 - Minimalistic database migration helper for Gorm ORM [go-gormigrate/gormigrate](https://github.com/go-gormigrate/gormigrate) ☆`1,179`
 - SQL parsing and migration toolkit [sunary/sqlize](https://github.com/sunary/sqlize) ☆`125`
@@ -527,14 +527,14 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--database-tools"></a>
 **Database Tools**
 
-- Database clustering for MySQL [vitessio/vitess](https://github.com/vitessio/vitess) ☆`21,455`
+- Database clustering for MySQL [vitessio/vitess](https://github.com/vitessio/vitess) ☆`21,459`
 - Streaming replication for SQLite. [benbjohnson/litestream](https://github.com/benbjohnson/litestream) ☆`14,821`
-- Cross-platform client for PostgreSQL databases [sosedoff/pgweb](https://github.com/sosedoff/pgweb) ☆`9,572`
+- Cross-platform client for PostgreSQL databases [sosedoff/pgweb](https://github.com/sosedoff/pgweb) ☆`9,574`
 - A powerful mysql toolset with Go [go-mysql-org/go-mysql](https://github.com/go-mysql-org/go-mysql) ☆`4,978`
 - PostgreSQL REST API server [prest/prest](https://github.com/prest/prest) ☆`4,643`
 - Open-Source ClickHouse http proxy and load balancer [ContentSquare/chproxy](https://github.com/ContentSquare/chproxy) ☆`1,489`
-- Advanced PostgreSQL scheduler [cybertec-postgresql/pg_timetable](https://github.com/cybertec-postgresql/pg_timetable) ☆`1,408`
-- Effortless database administration tool [liweiyi88/onedump](https://github.com/liweiyi88/onedump) ☆`1,003`
+- Advanced PostgreSQL scheduler [cybertec-postgresql/pg_timetable](https://github.com/cybertec-postgresql/pg_timetable) ☆`1,409`
+- Effortless database administration tool [liweiyi88/onedump](https://github.com/liweiyi88/onedump) ☆`1,004`
 - Redis RDB parser for Go [HDT3213/rdb](https://github.com/HDT3213/rdb) ☆`634`
 - Batch inserts for ClickHouse [nikepan/clickhouse-bulk](https://github.com/nikepan/clickhouse-bulk) ☆`511`
 - MySQL proxy with read/write split [wesql/wescale](https://github.com/wesql/wescale) ☆`317`
@@ -547,26 +547,26 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--databases-implemented-in-go"></a>
 **Databases Implemented in Go**
 
-- The Prometheus monitoring system and time series database. [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,425`
-- Cloud-native vector database [milvus-io/milvus](https://github.com/milvus-io/milvus) ☆`46,909`
-- Cloud-native distributed SQL DB [pingcap/tidb](https://github.com/pingcap/tidb) ☆`40,840`
-- Cloud native distributed SQL database [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) ☆`32,684`
-- Scalable datastore for metrics, events, and real-time analytics [influxdata/influxdb](https://github.com/influxdata/influxdb) ☆`31,866`
-- Dolt – Git for Data [dolthub/dolt](https://github.com/dolthub/dolt) ☆`25,163`
+- The Prometheus monitoring system and time series database. [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,427`
+- Cloud-native vector database [milvus-io/milvus](https://github.com/milvus-io/milvus) ☆`46,906`
+- Cloud-native distributed SQL DB [pingcap/tidb](https://github.com/pingcap/tidb) ☆`40,841`
+- Cloud native distributed SQL database [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) ☆`32,680`
+- Scalable datastore for metrics, events, and real-time analytics [influxdata/influxdb](https://github.com/influxdata/influxdb) ☆`31,868`
+- Dolt – Git for Data [dolthub/dolt](https://github.com/dolthub/dolt) ☆`25,159`
 - High-performance graph database for real-time use cases [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) ☆`21,861`
-- Fast time series database and monitoring [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ☆`18,379`
-- Lightweight distributed SQLite [rqlite/rqlite](https://github.com/rqlite/rqlite) ☆`18,025`
+- Fast time series database and monitoring [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ☆`18,380`
+- Lightweight distributed SQLite [rqlite/rqlite](https://github.com/rqlite/rqlite) ☆`18,028`
 - Vector database for objects and embeddings [weaviate/weaviate](https://github.com/weaviate/weaviate) ☆`17,001`
-- Fast key-value DB in Go. [dgraph-io/badger](https://github.com/dgraph-io/badger) ☆`15,903`
-- Low-latency key/value engine on Valkey with storage tiers [dicedb/dicedb](https://github.com/dicedb/dicedb) ☆`10,776`
-- An embedded key/value database for Go. [etcd-io/bbolt](https://github.com/etcd-io/bbolt) ☆`9,938`
+- Fast key-value DB in Go. [dgraph-io/badger](https://github.com/dgraph-io/badger) ☆`15,905`
+- Low-latency key/value engine on Valkey with storage tiers [dicedb/dicedb](https://github.com/dicedb/dicedb) ☆`10,777`
+- An embedded key/value database for Go. [etcd-io/bbolt](https://github.com/etcd-io/bbolt) ☆`9,939`
 - Immutable database with SQL [codenotary/immudb](https://github.com/codenotary/immudb) ☆`9,066`
-- RocksDB/LevelDB inspired key-value database in Go [cockroachdb/pebble](https://github.com/cockroachdb/pebble) ☆`6,204`
-- Fast key/value storage engine [rosedblabs/rosedb](https://github.com/rosedblabs/rosedb) ☆`4,892`
+- RocksDB/LevelDB inspired key-value database in Go [cockroachdb/pebble](https://github.com/cockroachdb/pebble) ☆`6,203`
+- Fast key/value storage engine [rosedblabs/rosedb](https://github.com/rosedblabs/rosedb) ☆`4,891`
 - Embeddable in-memory key/value DB [tidwall/buntdb](https://github.com/tidwall/buntdb) ☆`4,878`
 - Redis re-implemented with SQL [nalgeon/redka](https://github.com/nalgeon/redka) ☆`4,573`
 - Simple embeddable key/value store [nutsdb/nutsdb](https://github.com/nutsdb/nutsdb) ☆`3,590`
-- Scalable time-series database [lindb/lindb](https://github.com/lindb/lindb) ☆`3,062`
+- Scalable time-series database [lindb/lindb](https://github.com/lindb/lindb) ☆`3,063`
 - Key-value database with LSM and B+ tree [lotusdblabs/lotusdb](https://github.com/lotusdblabs/lotusdb) ☆`2,255`
 - Embedded database for Go [objectbox/objectbox-go](https://github.com/objectbox/objectbox-go) ☆`1,272`
 - Simple, fast key-val storage [couchbase/moss](https://github.com/couchbase/moss) ☆`1,013`
@@ -576,13 +576,13 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--distributed-storage"></a>
 **Distributed Storage**
 
-- Fast distributed storage for blobs [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,678`
-- Distributed POSIX filesystem [juicedata/juicefs](https://github.com/juicedata/juicefs) ☆`14,859`
+- Fast distributed storage for blobs [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,673`
+- Distributed POSIX filesystem [juicedata/juicefs](https://github.com/juicedata/juicefs) ☆`14,862`
 
 <a id="databases--interfaces-to-multiple-backends"></a>
 **Interfaces to Multiple Backends**
 
-- Key-value store abstraction [philippgille/gokv](https://github.com/philippgille/gokv) ☆`829`
+- Key-value store abstraction [philippgille/gokv](https://github.com/philippgille/gokv) ☆`828`
 - Transaction manager for Go [avito-tech/go-transaction-manager](https://github.com/avito-tech/go-transaction-manager) ☆`428`
 - Datastore Connectivity in go [viant/dsc](https://github.com/viant/dsc) ☆`38`
 - Generic Golang Key/Value trait for AWS storage services [fogfish/dynamo](https://github.com/fogfish/dynamo) ☆`24`
@@ -606,12 +606,12 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--orm"></a>
 **ORM**
 
-- The fantastic ORM library for Golang, aims to be developer friendly [go-gorm/gorm](https://github.com/go-gorm/gorm) ☆`40,030`
-- An entity framework for Go [ent/ent](https://github.com/ent/ent) ☆`17,257`
+- The fantastic ORM library for Golang, aims to be developer friendly [go-gorm/gorm](https://github.com/go-gorm/gorm) ☆`40,032`
+- An entity framework for Go [ent/ent](https://github.com/ent/ent) ☆`17,260`
 - Generate a Go ORM tailored to your database schema. [aarondl/sqlboiler](https://github.com/aarondl/sqlboiler) ☆`6,974`
-- SQL-first Golang ORM [uptrace/bun](https://github.com/uptrace/bun) ☆`5,021`
+- SQL-first Golang ORM [uptrace/bun](https://github.com/uptrace/bun) ☆`5,023`
 - Data access layer for databases [upper/db](https://github.com/upper/db) ☆`3,664`
-- SQL builder with ORM generator [stephenafamo/bob](https://github.com/stephenafamo/bob) ☆`1,816`
+- SQL builder with ORM generator [stephenafamo/bob](https://github.com/stephenafamo/bob) ☆`1,815`
 - SQL builder with zero-config ORM [huandu/go-sqlbuilder](https://github.com/huandu/go-sqlbuilder) ☆`1,733`
 - Modern ORM for Golang [go-rel/rel](https://github.com/go-rel/rel) ☆`789`
 - CQL: Compiled Query Language [FrancoLiberali/cql](https://github.com/FrancoLiberali/cql) ☆`17`
@@ -620,7 +620,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--query-language"></a>
 **Query Language**
 
-- Go generate based graphql server library [99designs/gqlgen](https://github.com/99designs/gqlgen) ☆`10,775`
+- Go generate based graphql server library [99designs/gqlgen](https://github.com/99designs/gqlgen) ☆`10,774`
 - Query and modify data formats [TomWright/dasel](https://github.com/TomWright/dasel) ☆`8,186`
 - GraphQL server with a focus on ease of use [graph-gophers/graphql-go](https://github.com/graph-gophers/graphql-go) ☆`4,750`
 - Model Query Language (mql) is a query language for your database models. [hashicorp/mql](https://github.com/hashicorp/mql) ☆`67`
@@ -629,10 +629,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--relational-database-drivers"></a>
 **Relational Database Drivers**
 
-- MySQL driver for database/sql [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) ☆`15,296`
+- MySQL driver for database/sql [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql) ☆`15,297`
 - PostgreSQL driver and toolkit for Go [jackc/pgx](https://github.com/jackc/pgx) ☆`14,571`
-- Microsoft SQL server driver written in go language [denisenkom/go-mssqldb](https://github.com/denisenkom/go-mssqldb) ☆`1,878`
-- Go bindings to SQLite using wasm2go [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3) ☆`1,158`
+- Microsoft SQL server driver written in go language [denisenkom/go-mssqldb](https://github.com/denisenkom/go-mssqldb) ☆`1,879`
+- Go bindings to SQLite using wasm2go [ncruces/go-sqlite3](https://github.com/ncruces/go-sqlite3) ☆`1,159`
 - GO DRiver for ORacle DB [godror/godror](https://github.com/godror/godror) ☆`602`
 - Golang SQLite without cgo [cvilsmeier/sqinn-go](https://github.com/cvilsmeier/sqinn-go) ☆`549`
 - A Simple and Powerful Golang SQL Library [VinGarcia/ksql](https://github.com/VinGarcia/ksql) ☆`360`
@@ -645,9 +645,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="databases--sql-query-builders"></a>
 **SQL Query Builders**
 
-- Generate type-safe code from SQL [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc) ☆`18,626`
+- Generate type-safe code from SQL [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc) ☆`18,623`
 - Generate Go code for databases [xo/dbtpl](https://github.com/xo/dbtpl) ☆`3,900`
-- Type-safe SQL builder with codegen [go-jet/jet](https://github.com/go-jet/jet) ☆`3,844`
+- Type-safe SQL builder with codegen [go-jet/jet](https://github.com/go-jet/jet) ☆`3,845`
 - SQL builder and query library for golang [doug-martin/goqu](https://github.com/doug-martin/goqu) ☆`2,679`
 - A lightweight DSL & ORM which helps you to write SQL in Go. [lqs/sqlingo](https://github.com/lqs/sqlingo) ☆`457`
 - Go database query builder library for PostgreSQL [arthurkushman/buildsqlx](https://github.com/arthurkushman/buildsqlx) ☆`186`
@@ -667,16 +667,16 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="devops--build--backup"></a>
 **Backup**
 
-- Open Source Continuous File Synchronization [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,826`
-- Syncs files with cloud storage [rclone/rclone](https://github.com/rclone/rclone) ☆`61,787`
-- Fast, secure backup program [restic/restic](https://github.com/restic/restic) ☆`37,966`
+- Open Source Continuous File Synchronization [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,816`
+- Syncs files with cloud storage [rclone/rclone](https://github.com/rclone/rclone) ☆`61,774`
+- Fast, secure backup program [restic/restic](https://github.com/restic/restic) ☆`37,963`
 - Cloud backup tool [gilbertchen/duplicacy](https://github.com/gilbertchen/duplicacy) ☆`5,710`
 
 <a id="devops--build--build-automation"></a>
 **Build Automation**
 
-- Live reload for Go apps [air-verse/air](https://github.com/air-verse/air) ☆`24,200`
-- Fast cross-platform build tool inspired by Make [go-task/task](https://github.com/go-task/task) ☆`16,478`
+- Live reload for Go apps [air-verse/air](https://github.com/air-verse/air) ☆`24,203`
+- Fast cross-platform build tool inspired by Make [go-task/task](https://github.com/go-task/task) ☆`16,483`
 - Markdown defined task runner. [joerdav/xc](https://github.com/joerdav/xc) ☆`1,417`
 - Task automation Go library [goyek/goyek](https://github.com/goyek/goyek) ☆`702`
 - Local-first CLI for defining and running your project's workflows. [flowexec/flow](https://github.com/flowexec/flow) ☆`139`
@@ -684,10 +684,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="devops--build--cicd"></a>
 **CI/CD**
 
-- Run your GitHub Actions locally [nektos/act](https://github.com/nektos/act) ☆`72,964`
-- End-to-end developer platform [harness/harness](https://github.com/harness/harness) ☆`39,127`
-- Simple, powerful CI/CD engine [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) ☆`8,419`
-- Enterprise CI/CD platform [ovh/cds](https://github.com/ovh/cds) ☆`4,854`
+- Run your GitHub Actions locally [nektos/act](https://github.com/nektos/act) ☆`72,960`
+- End-to-end developer platform [harness/harness](https://github.com/harness/harness) ☆`39,123`
+- Simple, powerful CI/CD engine [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) ☆`8,415`
+- Enterprise CI/CD platform [ovh/cds](https://github.com/ovh/cds) ☆`4,853`
 - Fast website link checker [raviqqe/muffet](https://github.com/raviqqe/muffet) ☆`2,619`
 - The One CD for All {applications, platforms, operations} [pipe-cd/pipecd](https://github.com/pipe-cd/pipecd) ☆`1,385`
 - Jenkins CLI allows you to manage your Jenkins in an easy way [jenkins-zh/jenkins-cli](https://github.com/jenkins-zh/jenkins-cli) ☆`429`
@@ -699,37 +699,37 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="devops--build--containers"></a>
 **Containers**
 
-- Container ecosystem components [moby/moby](https://github.com/moby/moby) ☆`72,405`
-- The Cloud Native Application Proxy [traefik/traefik](https://github.com/traefik/traefik) ☆`66,023`
-- The lazier way to manage everything docker [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) ☆`53,629`
-- Container runtimes on macOS (and Linux) with minimal setup [abiosoft/colima](https://github.com/abiosoft/colima) ☆`32,102`
+- Container ecosystem components [moby/moby](https://github.com/moby/moby) ☆`72,403`
+- The Cloud Native Application Proxy [traefik/traefik](https://github.com/traefik/traefik) ☆`66,016`
+- The lazier way to manage everything docker [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) ☆`53,627`
+- Container runtimes on macOS (and Linux) with minimal setup [abiosoft/colima](https://github.com/abiosoft/colima) ☆`32,094`
 - Container registry with access control and scanning [goharbor/harbor](https://github.com/goharbor/harbor) ☆`30,223`
 - Linux virtual machines, with a focus on running containers [lima-vm/lima](https://github.com/lima-vm/lima) ☆`22,689`
-- An open and reliable container runtime [containerd/containerd](https://github.com/containerd/containerd) ☆`21,610`
-- Reports resource use of running containers [google/cadvisor](https://github.com/google/cadvisor) ☆`19,601`
-- Runs containers from an OCI bundle [opencontainers/runc](https://github.com/opencontainers/runc) ☆`13,630`
+- An open and reliable container runtime [containerd/containerd](https://github.com/containerd/containerd) ☆`21,615`
+- Reports resource use of running containers [google/cadvisor](https://github.com/google/cadvisor) ☆`19,600`
+- Runs containers from an OCI bundle [opencontainers/runc](https://github.com/opencontainers/runc) ☆`13,631`
 - Stores and serves OCI container images [distribution/distribution](https://github.com/distribution/distribution) ☆`10,737`
 - Build and deploy Go applications [ko-build/ko](https://github.com/ko-build/ko) ☆`8,611`
-- Automate Docker container image updates [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watchtower) ☆`5,006`
+- Automate Docker container image updates [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watchtower) ☆`5,003`
 - Reverse-engineering tool for docker environments [s0rg/decompose](https://github.com/s0rg/decompose) ☆`144`
 - Docker for Go with MinGW toolchain [x1unix/docker-go-mingw](https://github.com/x1unix/docker-go-mingw) ☆`56`
 
 <a id="devops--build--devops-utilities"></a>
 **DevOps Utilities**
 
-- Dashboards for metrics, logs, and traces [grafana/grafana](https://github.com/grafana/grafana) ☆`78,613`
-- Self-hosted Git service [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,705`
-- Finds vulnerabilities and secrets in images and repos [aquasecurity/trivy](https://github.com/aquasecurity/trivy) ☆`41,165`
-- Like Prometheus, but for logs. [grafana/loki](https://github.com/grafana/loki) ☆`29,620`
-- Collects metrics, logs, and events [influxdata/telegraf](https://github.com/influxdata/telegraf) ☆`17,962`
-- Developer-oriented status page with alerting [TwiN/gatus](https://github.com/TwiN/gatus) ☆`13,175`
-- OpenTelemetry Collector [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) ☆`7,888`
-- AI-native device management for every OS [fleetdm/fleet](https://github.com/fleetdm/fleet) ☆`7,388`
-- Making it easy to write shell-like scripts in Go [bitfield/script](https://github.com/bitfield/script) ☆`7,050`
-- Stores distributed traces [grafana/tempo](https://github.com/grafana/tempo) ☆`5,630`
-- Fullstack Workspace for Humans & Machines [taubyte/tau](https://github.com/taubyte/tau) ☆`5,191`
+- Dashboards for metrics, logs, and traces [grafana/grafana](https://github.com/grafana/grafana) ☆`78,602`
+- Self-hosted Git service [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,700`
+- Finds vulnerabilities and secrets in images and repos [aquasecurity/trivy](https://github.com/aquasecurity/trivy) ☆`40,997`
+- Like Prometheus, but for logs. [grafana/loki](https://github.com/grafana/loki) ☆`29,621`
+- Collects metrics, logs, and events [influxdata/telegraf](https://github.com/influxdata/telegraf) ☆`17,963`
+- Developer-oriented status page with alerting [TwiN/gatus](https://github.com/TwiN/gatus) ☆`13,171`
+- OpenTelemetry Collector [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) ☆`7,886`
+- AI-native device management for every OS [fleetdm/fleet](https://github.com/fleetdm/fleet) ☆`7,386`
+- Making it easy to write shell-like scripts in Go [bitfield/script](https://github.com/bitfield/script) ☆`7,052`
+- Stores distributed traces [grafana/tempo](https://github.com/grafana/tempo) ☆`5,629`
+- Fullstack Workspace for Humans & Machines [taubyte/tau](https://github.com/taubyte/tau) ☆`5,190`
 - Service health monitoring tool [megaease/easeprobe](https://github.com/megaease/easeprobe) ☆`2,298`
-- Clone entire GitHub orgs [gabrie30/ghorg](https://github.com/gabrie30/ghorg) ☆`2,177`
+- Clone entire GitHub orgs [gabrie30/ghorg](https://github.com/gabrie30/ghorg) ☆`2,178`
 - Modern Job Scheduler [ajvb/kala](https://github.com/ajvb/kala) ☆`2,157`
 - Local CLI Copilot, powered by Ollama. [yusufcanb/tlm](https://github.com/yusufcanb/tlm) ☆`1,489`
 - Automation engine with YAML config [ovh/utask](https://github.com/ovh/utask) ☆`1,417`
@@ -748,9 +748,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="devops--build--infrastructure"></a>
 **Infrastructure**
 
-- Pulumi - Infrastructure as Code in any programming language [pulumi/pulumi](https://github.com/pulumi/pulumi) ☆`26,015`
-- Access gateway for servers, Kubernetes, and databases [gravitational/teleport](https://github.com/gravitational/teleport) ☆`21,209`
-- Build machine images from config [hashicorp/packer](https://github.com/hashicorp/packer) ☆`15,858`
+- Pulumi - Infrastructure as Code in any programming language [pulumi/pulumi](https://github.com/pulumi/pulumi) ☆`26,016`
+- Access gateway for servers, Kubernetes, and databases [gravitational/teleport](https://github.com/gravitational/teleport) ☆`21,210`
+- Build machine images from config [hashicorp/packer](https://github.com/hashicorp/packer) ☆`15,860`
 - Pomerium is an identity and context-aware access proxy. [pomerium/pomerium](https://github.com/pomerium/pomerium) ☆`5,144`
 - Parallel S3 and local filesystem execution tool. [peak/s5cmd](https://github.com/peak/s5cmd) ☆`4,262`
 - Aptly - Debian repository management tool [aptly-dev/aptly](https://github.com/aptly-dev/aptly) ☆`2,897`
@@ -760,23 +760,23 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="devops--build--kubernetes"></a>
 **Kubernetes**
 
-- Production-Grade Container Scheduling and Management [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ☆`127,807`
-- Connect, secure, control, and observe services. [istio/istio](https://github.com/istio/istio) ☆`38,601`
-- Kubernetes CLI To Manage Your Clusters In Style! [derailed/k9s](https://github.com/derailed/k9s) ☆`35,266`
-- Lightweight Kubernetes [k3s-io/k3s](https://github.com/k3s-io/k3s) ☆`34,742`
-- Run Kubernetes locally [kubernetes/minikube](https://github.com/kubernetes/minikube) ☆`32,311`
-- The Kubernetes Package Manager [helm/helm](https://github.com/helm/helm) ☆`30,792`
+- Production-Grade Container Scheduling and Management [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ☆`127,794`
+- Connect, secure, control, and observe services. [istio/istio](https://github.com/istio/istio) ☆`38,602`
+- Kubernetes CLI To Manage Your Clusters In Style! [derailed/k9s](https://github.com/derailed/k9s) ☆`35,265`
+- Lightweight Kubernetes [k3s-io/k3s](https://github.com/k3s-io/k3s) ☆`34,743`
+- Run Kubernetes locally [kubernetes/minikube](https://github.com/kubernetes/minikube) ☆`32,313`
+- The Kubernetes Package Manager [helm/helm](https://github.com/helm/helm) ☆`30,795`
 - EBPF-based Networking, Security, and Observability [cilium/cilium](https://github.com/cilium/cilium) ☆`26,031`
-- Declarative Continuous Deployment for Kubernetes [argoproj/argo-cd](https://github.com/argoproj/argo-cd) ☆`24,847`
+- Declarative Continuous Deployment for Kubernetes [argoproj/argo-cd](https://github.com/argoproj/argo-cd) ☆`24,844`
 - Installs and upgrades Kubernetes clusters [kubernetes/kops](https://github.com/kubernetes/kops) ☆`16,736`
-- Easy and Repeatable Kubernetes Development [GoogleContainerTools/skaffold](https://github.com/GoogleContainerTools/skaffold) ☆`15,940`
-- Kubernetes IN Docker - local clusters for testing Kubernetes [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) ☆`15,700`
-- Customization of kubernetes YAML configurations [kubernetes-sigs/kustomize](https://github.com/kubernetes-sigs/kustomize) ☆`12,236`
-- API traffic analyzer for Kubernetes [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) ☆`12,177`
+- Easy and Repeatable Kubernetes Development [GoogleContainerTools/skaffold](https://github.com/GoogleContainerTools/skaffold) ☆`15,941`
+- Kubernetes IN Docker - local clusters for testing Kubernetes [kubernetes-sigs/kind](https://github.com/kubernetes-sigs/kind) ☆`15,702`
+- Customization of kubernetes YAML configurations [kubernetes-sigs/kustomize](https://github.com/kubernetes-sigs/kustomize) ☆`12,238`
+- API traffic analyzer for Kubernetes [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) ☆`12,181`
 - Service mesh for Kubernetes [linkerd/linkerd2](https://github.com/linkerd/linkerd2) ☆`11,567`
-- Network fabric for containers [flannel-io/flannel](https://github.com/flannel-io/flannel) ☆`9,583`
+- Network fabric for containers [flannel-io/flannel](https://github.com/flannel-io/flannel) ☆`9,582`
 - EBPF Kubernetes monitoring tool [getanteon/anteon](https://github.com/getanteon/anteon) ☆`8,507`
-- The Modern Application Platform. [kubevela/kubevela](https://github.com/kubevela/kubevela) ☆`7,943`
+- The Modern Application Platform. [kubevela/kubevela](https://github.com/kubevela/kubevela) ☆`7,942`
 - Container metrics for Kubernetes autoscaling [kubernetes-sigs/metrics-server](https://github.com/kubernetes-sigs/metrics-server) ☆`6,810`
 - Little helper to run CNCF's k3s in Docker [k3d-io/k3d](https://github.com/k3d-io/k3d) ☆`6,652`
 - Go microservice template for Kubernetes [stefanprodan/podinfo](https://github.com/stefanprodan/podinfo) ☆`6,063`
@@ -788,17 +788,17 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="devops--build--load-testing"></a>
 **Load Testing**
 
-- A modern load testing tool, using Go and JavaScript [grafana/k6](https://github.com/grafana/k6) ☆`32,578`
-- HTTP load testing tool and library. It's over 9000! [tsenart/vegeta](https://github.com/tsenart/vegeta) ☆`25,275`
-- Fast cross-platform HTTP benchmarking tool written in Go [codesenberg/bombardier](https://github.com/codesenberg/bombardier) ☆`6,862`
+- A modern load testing tool, using Go and JavaScript [grafana/k6](https://github.com/grafana/k6) ☆`32,577`
+- HTTP load testing tool and library. It's over 9000! [tsenart/vegeta](https://github.com/tsenart/vegeta) ☆`25,278`
+- Fast cross-platform HTTP benchmarking tool written in Go [codesenberg/bombardier](https://github.com/codesenberg/bombardier) ☆`6,863`
 - Modern cross-platform HTTP load-testing tool written in Go [rogerwelin/cassowary](https://github.com/rogerwelin/cassowary) ☆`812`
 ## Email
 
-- An email and SMTP testing tool with API for developers [axllent/mailpit](https://github.com/axllent/mailpit) ☆`11,233`
+- An email and SMTP testing tool with API for developers [axllent/mailpit](https://github.com/axllent/mailpit) ☆`11,228`
 - Composable all-in-one mail server. [foxcpp/maddy](https://github.com/foxcpp/maddy) ☆`6,149`
-- Modern secure mail server [mjl-/mox](https://github.com/mjl-/mox) ☆`6,006`
+- Modern secure mail server [mjl-/mox](https://github.com/mjl-/mox) ☆`6,005`
 - Clean HTML email generator [matcornic/hermes](https://github.com/matcornic/hermes) ☆`3,048`
-- Email verification without sending emails [AfterShip/email-verifier](https://github.com/AfterShip/email-verifier) ☆`1,673`
+- Email verification without sending emails [AfterShip/email-verifier](https://github.com/AfterShip/email-verifier) ☆`1,672`
 - Easy to use, yet comprehensive library for sending mails with Go [wneessen/go-mail](https://github.com/wneessen/go-mail) ☆`1,527`
 - The Official Twilio SendGrid Golang API Library [sendgrid/sendgrid-go](https://github.com/sendgrid/sendgrid-go) ☆`1,064`
 - Go library for the Mailgun API. [mailgun/mailgun-go](https://github.com/mailgun/mailgun-go) ☆`743`
@@ -814,10 +814,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="finance--blockchain--blockchain"></a>
 **Blockchain**
 
-- Go implementation of the Ethereum protocol [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) ☆`51,505`
+- Go implementation of the Ethereum protocol [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) ☆`51,504`
 - Permissioned distributed ledger [hyperledger/fabric](https://github.com/hyperledger/fabric) ☆`16,800`
-- IPFS daemon with CLI, HTTP gateway, and RPC [ipfs/kubo](https://github.com/ipfs/kubo) ☆`17,210`
-- Lightning Network Daemon [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) ☆`8,234`
+- IPFS daemon with CLI, HTTP gateway, and RPC [ipfs/kubo](https://github.com/ipfs/kubo) ☆`17,209`
+- Lightning Network Daemon [lightningnetwork/lnd](https://github.com/lightningnetwork/lnd) ☆`8,236`
 - Framework for customizable interoperable blockchains [cosmos/cosmos-sdk](https://github.com/cosmos/cosmos-sdk) ☆`7,097`
 - Go SDK library and RPC client for the Solana Blockchain [solana-foundation/solana-go](https://github.com/solana-foundation/solana-go) ☆`1,586`
 - Interpreted Go virtual machine [gnolang/gno](https://github.com/gnolang/gno) ☆`1,097`
@@ -827,13 +827,13 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="finance--blockchain--financial"></a>
 **Financial**
 
-- Arbitrary-precision fixed-point decimal numbers in Go [shopspring/decimal](https://github.com/shopspring/decimal) ☆`7,544`
+- Arbitrary-precision fixed-point decimal numbers in Go [shopspring/decimal](https://github.com/shopspring/decimal) ☆`7,543`
 - Terminal stock and crypto tracker [achannarasappa/ticker](https://github.com/achannarasappa/ticker) ☆`6,286`
-- Go implementation of Fowler's Money pattern [Rhymond/go-money](https://github.com/Rhymond/go-money) ☆`1,920`
+- Go implementation of Fowler's Money pattern [Rhymond/go-money](https://github.com/Rhymond/go-money) ☆`1,922`
 - The modern cryptocurrency trading bot framework written in Go. [c9s/bbgo](https://github.com/c9s/bbgo) ☆`1,686`
-- The programmable open source core ledger for fintech [formancehq/ledger](https://github.com/formancehq/ledger) ☆`1,521`
+- The programmable open source core ledger for fintech [formancehq/ledger](https://github.com/formancehq/ledger) ☆`1,519`
 - Currency handling for Go. [bojanz/currency](https://github.com/bojanz/currency) ☆`644`
-- ACH file reader, writer, validator [moov-io/ach](https://github.com/moov-io/ach) ☆`577`
+- ACH file reader, writer, validator [moov-io/ach](https://github.com/moov-io/ach) ☆`576`
 - Go Business Language [invopop/gobl](https://github.com/invopop/gobl) ☆`325`
 - Correctly rounded decimals for Go [govalues/decimal](https://github.com/govalues/decimal) ☆`251`
 - High-precision decimal library [quagmt/udecimal](https://github.com/quagmt/udecimal) ☆`203`
@@ -855,14 +855,13 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="gui--desktop--gui"></a>
 **GUI**
 
-- Cross platform GUI toolkit in Go inspired by Material Design [fyne-io/fyne](https://github.com/fyne-io/fyne) ☆`28,922`
-- Tiny webview library for Go [webview/webview](https://github.com/webview/webview) ☆`14,365`
+- Cross platform GUI toolkit in Go inspired by Material Design [fyne-io/fyne](https://github.com/fyne-io/fyne) ☆`28,925`
+- Tiny webview library for Go [webview/webview](https://github.com/webview/webview) ☆`14,366`
 - Cross-platform RPA and GUI automation [go-vgo/robotgo](https://github.com/go-vgo/robotgo) ☆`10,921`
-- Build progressive web apps with Go and WASM [maxence-charriere/go-app](https://github.com/maxence-charriere/go-app) ☆`8,992`
+- Build progressive web apps with Go and WASM [maxence-charriere/go-app](https://github.com/maxence-charriere/go-app) ☆`8,993`
 - Native Mac APIs for Go. Previously known as MacDriver [progrium/darwinkit](https://github.com/progrium/darwinkit) ☆`5,445`
-- Powerful GUI framework for Go [cogentcore/core](https://github.com/cogentcore/core) ☆`2,358`
+- Powerful GUI framework for Go [cogentcore/core](https://github.com/cogentcore/core) ☆`2,359`
 - Go bindings for GTK3 [gotk3/gotk3](https://github.com/gotk3/gotk3) ☆`2,212`
-- React-like desktop GUI toolkit for Go [roblillack/spot](https://github.com/roblillack/spot) ☆`1,247`
 - Zenity dialogs for Golang, Windows, macOS [ncruces/zenity](https://github.com/ncruces/zenity) ☆`938`
 - CEF-based GUI framework [energye/energy](https://github.com/energye/energy) ☆`626`
 - Auto generated Go wrapper for Dear ImGui via cimgui [AllenDang/cimgui-go](https://github.com/AllenDang/cimgui-go) ☆`543`
@@ -878,7 +877,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="game-development--game-engines"></a>
 **Game Engines**
 
-- A dead simple 2D game engine for Go [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) ☆`13,722`
+- A dead simple 2D game engine for Go [hajimehoshi/ebiten](https://github.com/hajimehoshi/ebiten) ☆`13,725`
 - Game server with clustering support [topfreegames/pitaya](https://github.com/topfreegames/pitaya) ☆`2,861`
 - Distributed game server engine [xiaonanln/goworld](https://github.com/xiaonanln/goworld) ☆`2,722`
 - Go bindings for raylib [gen2brain/raylib-go](https://github.com/gen2brain/raylib-go) ☆`2,588`
@@ -912,17 +911,17 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="go-tooling--compilers"></a>
 **Compilers**
 
-- A compiler from Go to JavaScript for running Go code in a browser [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs) ☆`13,211`
+- A compiler from Go to JavaScript for running Go code in a browser [gopherjs/gopherjs](https://github.com/gopherjs/gopherjs) ☆`13,210`
 - Compile shell scripts to static binaries. [yassinebenaid/bunster](https://github.com/yassinebenaid/bunster) ☆`2,679`
 - Import Go libraries in Haxe [go2hx/go2hx](https://github.com/go2hx/go2hx) ☆`156`
 
 <a id="go-tooling--editor-plugins"></a>
 **Editor Plugins**
 
-- Go development plugin for Vim [fatih/vim-go](https://github.com/fatih/vim-go) ☆`16,223`
+- Go development plugin for Vim [fatih/vim-go](https://github.com/fatih/vim-go) ☆`16,222`
 - LiteIDE is a simple, open source, cross-platform Go IDE. [visualfc/liteide](https://github.com/visualfc/liteide) ☆`7,774`
 - An autocompletion daemon for the Go programming language [nsf/gocode](https://github.com/nsf/gocode) ☆`4,980`
-- Go extension for Visual Studio Code [golang/vscode-go](https://github.com/golang/vscode-go) ☆`4,288`
+- Go extension for Visual Studio Code [golang/vscode-go](https://github.com/golang/vscode-go) ☆`4,287`
 - Emacs mode for the Go programming language [dominikh/go-mode.el](https://github.com/dominikh/go-mode.el) ☆`1,459`
 - Imports sorting and code formatting tool [incu6us/goimports-reviser](https://github.com/incu6us/goimports-reviser) ☆`721`
 
@@ -936,11 +935,11 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="go-tooling--go-tools"></a>
 **Go Tools**
 
-- Delve is a debugger for the Go programming language. [go-delve/delve](https://github.com/go-delve/delve) ☆`25,000`
-- Swagger 2.0 implementation for go [go-swagger/go-swagger](https://github.com/go-swagger/go-swagger) ☆`10,006`
-- Visualize call graph of a Go program using Graphviz [ondrajz/go-callvis](https://github.com/ondrajz/go-callvis) ☆`6,526`
-- Analyze compiled Go binary size [Zxilly/go-size-analyzer](https://github.com/Zxilly/go-size-analyzer) ☆`2,200`
-- Protect against malicious open source packages [safedep/vet](https://github.com/safedep/vet) ☆`1,133`
+- Delve is a debugger for the Go programming language. [go-delve/delve](https://github.com/go-delve/delve) ☆`24,998`
+- Swagger 2.0 implementation for go [go-swagger/go-swagger](https://github.com/go-swagger/go-swagger) ☆`10,005`
+- Visualize call graph of a Go program using Graphviz [ondrajz/go-callvis](https://github.com/ondrajz/go-callvis) ☆`6,527`
+- Analyze compiled Go binary size [Zxilly/go-size-analyzer](https://github.com/Zxilly/go-size-analyzer) ☆`2,201`
+- Protect against malicious open source packages [safedep/vet](https://github.com/safedep/vet) ☆`1,134`
 - PEG parser generator for Go [pointlander/peg](https://github.com/pointlander/peg) ☆`1,122`
 - Go notebook kernel for Jupyter [janpfeifer/gonb](https://github.com/janpfeifer/gonb) ☆`1,056`
 - Task runner for local and remote hosts [alajmo/sake](https://github.com/alajmo/sake) ☆`754`
@@ -957,16 +956,16 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="hardware--iot--hardware"></a>
 **Hardware**
 
-- Psutil for golang [shirou/gopsutil](https://github.com/shirou/gopsutil) ☆`11,952`
-- Arduino command line tool [arduino/arduino-cli](https://github.com/arduino/arduino-cli) ☆`5,118`
+- Psutil for golang [shirou/gopsutil](https://github.com/shirou/gopsutil) ☆`11,951`
+- Arduino command line tool [arduino/arduino-cli](https://github.com/arduino/arduino-cli) ☆`5,119`
 - Go HardWare discovery/inspection library [jaypipes/ghw](https://github.com/jaypipes/ghw) ☆`1,879`
 - Linux system information library [zcalusic/sysinfo](https://github.com/zcalusic/sysinfo) ☆`582`
 
 <a id="hardware--iot--iot"></a>
 **IoT**
 
-- Robotics and IoT framework [hybridgroup/gobot](https://github.com/hybridgroup/gobot) ☆`9,511`
-- Lightweight data stream processing engine for IoT edge [lf-edge/ekuiper](https://github.com/lf-edge/ekuiper) ☆`1,760`
+- Robotics and IoT framework [hybridgroup/gobot](https://github.com/hybridgroup/gobot) ☆`9,510`
+- Lightweight data stream processing engine for IoT edge [lf-edge/ekuiper](https://github.com/lf-edge/ekuiper) ☆`1,759`
 - Lightweight rule engine framework [rulego/rulego](https://github.com/rulego/rulego) ☆`1,656`
 - Kubernetes-native IoT gateway [Edgenesis/shifu](https://github.com/Edgenesis/shifu) ☆`1,437`
 - Software package for automation [e154/smart-home](https://github.com/e154/smart-home) ☆`101`
@@ -984,9 +983,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="networking--dns"></a>
 **DNS**
 
-- CoreDNS is a DNS server that chains plugins [coredns/coredns](https://github.com/coredns/coredns) ☆`14,525`
-- DNS library in Go [miekg/dns](https://github.com/miekg/dns) ☆`8,844`
-- DNS ad-blocker for local networks [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ☆`7,338`
+- CoreDNS is a DNS server that chains plugins [coredns/coredns](https://github.com/coredns/coredns) ☆`14,527`
+- DNS library in Go [miekg/dns](https://github.com/miekg/dns) ☆`8,842`
+- DNS ad-blocker for local networks [0xERR0R/blocky](https://github.com/0xERR0R/blocky) ☆`7,341`
 - Command-line DNS Client for Humans. Written in Golang [mr-karan/doggo](https://github.com/mr-karan/doggo) ☆`4,587`
 - Simple mDNS client/server library in Golang [hashicorp/mdns](https://github.com/hashicorp/mdns) ☆`1,409`
 - High-performance recursive DNS [semihalev/sdns](https://github.com/semihalev/sdns) ☆`1,097`
@@ -1010,8 +1009,8 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="networking--http--proxy"></a>
 **HTTP & Proxy**
 
-- Fast HTTP package for Go [valyala/fasthttp](https://github.com/valyala/fasthttp) ☆`23,530`
-- An HTTP proxy library for Go [elazarl/goproxy](https://github.com/elazarl/goproxy) ☆`6,783`
+- Fast HTTP package for Go [valyala/fasthttp](https://github.com/valyala/fasthttp) ☆`23,532`
+- An HTTP proxy library for Go [elazarl/goproxy](https://github.com/elazarl/goproxy) ☆`6,784`
 - HTTP proxy handler and dialer [wzshiming/httpproxy](https://github.com/wzshiming/httpproxy) ☆`33`
 
 <a id="networking--http-clients"></a>
@@ -1021,9 +1020,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 - Simple Go HTTP client with Black Magic [imroc/req](https://github.com/imroc/req) ☆`4,884`
 - An enhanced HTTP client for Go [gojek/heimdall](https://github.com/gojek/heimdall) ☆`2,775`
 - Retryable HTTP client in Go [hashicorp/go-retryablehttp](https://github.com/hashicorp/go-retryablehttp) ☆`2,365`
-- HTTP client with TLS fingerprint spoofing [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) ☆`1,983`
-- A Go HTTP client library for creating and sending API requests [dghubble/sling](https://github.com/dghubble/sling) ☆`1,721`
-- HTTP requests for Gophers [gophertools/requests](https://github.com/gophertools/requests) ☆`1,670`
+- HTTP client with TLS fingerprint spoofing [bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client) ☆`1,982`
+- A Go HTTP client library for creating and sending API requests [dghubble/sling](https://github.com/dghubble/sling) ☆`1,720`
+- HTTP requests for Gophers [gophertools/requests](https://github.com/gophertools/requests) ☆`1,671`
 - HTTP client to spoof TLS/JA3 fingerprint [Noooste/azuretls-client](https://github.com/Noooste/azuretls-client) ☆`474`
 - Fluent HTTP client for Go [opus-domini/fast-shot](https://github.com/opus-domini/fast-shot) ☆`128`
 - OpenTelemetry metrics for HTTP clients [NdoleStudio/go-otelroundtripper](https://github.com/NdoleStudio/go-otelroundtripper) ☆`87`
@@ -1034,19 +1033,19 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="networking--servers"></a>
 **Servers**
 
-- Multi-platform web server with HTTPS [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,232`
-- Distributed key-value store [etcd-io/etcd](https://github.com/etcd-io/etcd) ☆`52,762`
+- Multi-platform web server with HTTPS [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,222`
+- Distributed key-value store [etcd-io/etcd](https://github.com/etcd-io/etcd) ☆`52,758`
 - Full-featured SFTP/FTP/HTTP server [drakkan/sftpgo](https://github.com/drakkan/sftpgo) ☆`12,963`
-- Lightweight webhook server [adnanh/webhook](https://github.com/adnanh/webhook) ☆`12,277`
+- Lightweight webhook server [adnanh/webhook](https://github.com/adnanh/webhook) ☆`12,279`
 - High-performance PHP application server [roadrunner-server/roadrunner](https://github.com/roadrunner-server/roadrunner) ☆`8,524`
 - A Cloud Native traffic orchestration system. (CNCF Project) [easegress-io/easegress](https://github.com/easegress-io/easegress) ☆`5,867`
 - Make SSH apps, just like that! [charmbracelet/wish](https://github.com/charmbracelet/wish) ☆`5,632`
 - Enterprise-ready, Git native feature management solution [flipt-io/flipt](https://github.com/flipt-io/flipt) ☆`4,964`
-- Open platform to collect and prioritize feedback [getfider/fider](https://github.com/getfider/fider) ☆`4,690`
+- Open platform to collect and prioritize feedback [getfider/fider](https://github.com/getfider/fider) ☆`4,689`
 - Web server with Lua and Markdown [xyproto/algernon](https://github.com/xyproto/algernon) ☆`3,031`
 - Feature flagging and A/B testing [openflagr/flagr](https://github.com/openflagr/flagr) ☆`2,620`
-- Open source feature flag solution [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) ☆`2,170`
-- Executing shell commands via HTTP server [msoap/shell2http](https://github.com/msoap/shell2http) ☆`1,520`
+- Open source feature flag solution [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag) ☆`2,169`
+- Executing shell commands via HTTP server [msoap/shell2http](https://github.com/msoap/shell2http) ☆`1,519`
 - Open source Cloud Run alternative [openrundev/openrun](https://github.com/openrundev/openrun) ☆`1,016`
 - The Next-Generation Webhooks Gateway. [webhookx-io/webhookx](https://github.com/webhookx-io/webhookx) ☆`301`
 - Prometheus proxy with tenant ID injection [blind-oracle/cortex-tenant](https://github.com/blind-oracle/cortex-tenant) ☆`143`
@@ -1059,7 +1058,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **Network Utilities**
 
 - Load testing and echo server [fortio/fortio](https://github.com/fortio/fortio) ☆`3,748`
-- Download files from URLs [hashicorp/go-getter](https://github.com/hashicorp/go-getter) ☆`1,827`
+- Download files from URLs [hashicorp/go-getter](https://github.com/hashicorp/go-getter) ☆`1,828`
 - Dynamic DNS client for multiple providers [TimothyYe/godns](https://github.com/TimothyYe/godns) ☆`1,787`
 - Download manager package [cavaliergopher/grab](https://github.com/cavaliergopher/grab) ☆`1,487`
 - Cross-platform local peer discovery [schollz/peerdiscovery](https://github.com/schollz/peerdiscovery) ☆`680`
@@ -1081,11 +1080,11 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="networking--protocols"></a>
 **Protocols**
 
-- Pure Go implementation of the WebRTC API [pion/webrtc](https://github.com/pion/webrtc) ☆`16,971`
+- Pure Go implementation of the WebRTC API [pion/webrtc](https://github.com/pion/webrtc) ☆`16,972`
 - A production-ready QUIC implementation in pure Go [quic-go/quic-go](https://github.com/quic-go/quic-go) ☆`11,888`
 - Provides packet processing capabilities for Go [google/gopacket](https://github.com/google/gopacket) ☆`6,798`
-- BGP implemented in the Go Programming Language [osrg/gobgp](https://github.com/osrg/gobgp) ☆`4,130`
-- Fast websocket server and client [lxzan/gws](https://github.com/lxzan/gws) ☆`1,811`
+- BGP implemented in the Go Programming Language [osrg/gobgp](https://github.com/osrg/gobgp) ☆`4,129`
+- Fast websocket server and client [lxzan/gws](https://github.com/lxzan/gws) ☆`1,812`
 - An SNMP library written in Go [gosnmp/gosnmp](https://github.com/gosnmp/gosnmp) ☆`1,262`
 - RTSP client and server library for the Go programming language [bluenviron/gortsplib](https://github.com/bluenviron/gortsplib) ☆`951`
 - A go implementation of the STUN client (RFC 3489 and RFC 5389) [ccding/go-stun](https://github.com/ccding/go-stun) ☆`721`
@@ -1097,7 +1096,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="networking--rpc"></a>
 **RPC**
 
-- The Go language implementation of gRPC. HTTP/2 based RPC [grpc/grpc-go](https://github.com/grpc/grpc-go) ☆`23,146`
+- The Go language implementation of gRPC. HTTP/2 based RPC [grpc/grpc-go](https://github.com/grpc/grpc-go) ☆`23,147`
 - Two-way RPC with broadcast support [lesismal/arpc](https://github.com/lesismal/arpc) ☆`1,090`
 - A simple go implementation of json rpc 2.0 client over http [ybbus/jsonrpc](https://github.com/ybbus/jsonrpc) ☆`372`
 - The jsonrpc package helps implement of JSON-RPC 2.0 [osamingo/jsonrpc](https://github.com/osamingo/jsonrpc) ☆`193`
@@ -1106,7 +1105,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **SSH & SFTP**
 
 - Easy SSH servers in Golang [gliderlabs/ssh](https://github.com/gliderlabs/ssh) ☆`4,203`
-- SFTP support for the go.crypto/ssh package [pkg/sftp](https://github.com/pkg/sftp) ☆`1,673`
+- SFTP support for the go.crypto/ssh package [pkg/sftp](https://github.com/pkg/sftp) ☆`1,674`
 - Windows remote command library [masterzen/winrm](https://github.com/masterzen/winrm) ☆`484`
 
 <a id="networking--tcpudp-frameworks"></a>
@@ -1115,7 +1114,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 - High-performance event-loop network [panjf2000/gnet](https://github.com/panjf2000/gnet) ☆`11,285`
 - Reliable UDP library for Go, with error correction [xtaci/kcp-go](https://github.com/xtaci/kcp-go) ☆`4,558`
 - High-performance I/O framework [cloudwego/netpoll](https://github.com/cloudwego/netpoll) ☆`4,621`
-- High-performance network library [lesismal/nbio](https://github.com/lesismal/nbio) ☆`2,754`
+- High-performance network library [lesismal/nbio](https://github.com/lesismal/nbio) ☆`2,755`
 - High-performance, minimalist async-io (proactor) networking for Golang. [xtaci/gaio](https://github.com/xtaci/gaio) ☆`916`
 - Simple I/O event notification library wirtten in Golang [cheng-zhongliang/event](https://github.com/cheng-zhongliang/event) ☆`119`
 - High performance net library for game server [fish-tennis/gnet](https://github.com/fish-tennis/gnet) ☆`27`
@@ -1123,13 +1122,13 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="networking--vpn--tunneling"></a>
 **VPN & Tunneling**
 
-- Reverse proxy for a server behind NAT [fatedier/frp](https://github.com/fatedier/frp) ☆`111,197`
-- Self-hosted control server for Tailscale [juanfont/headscale](https://github.com/juanfont/headscale) ☆`47,034`
-- The easiest, most secure way to use WireGuard and 2FA. [tailscale/tailscale](https://github.com/tailscale/tailscale) ☆`41,135`
-- Mesh network across machines you control [netbirdio/netbird](https://github.com/netbirdio/netbird) ☆`31,915`
-- Overlay network for hosts you control [slackhq/nebula](https://github.com/slackhq/nebula) ☆`18,650`
-- Cloudflare Tunnel client [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) ☆`17,042`
-- TUN to SOCKS proxy [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks) ☆`5,621`
+- Reverse proxy for a server behind NAT [fatedier/frp](https://github.com/fatedier/frp) ☆`111,191`
+- Self-hosted control server for Tailscale [juanfont/headscale](https://github.com/juanfont/headscale) ☆`47,011`
+- The easiest, most secure way to use WireGuard and 2FA. [tailscale/tailscale](https://github.com/tailscale/tailscale) ☆`41,086`
+- Mesh network across machines you control [netbirdio/netbird](https://github.com/netbirdio/netbird) ☆`31,894`
+- Overlay network for hosts you control [slackhq/nebula](https://github.com/slackhq/nebula) ☆`18,647`
+- Cloudflare Tunnel client [cloudflare/cloudflared](https://github.com/cloudflare/cloudflared) ☆`17,040`
+- TUN to SOCKS proxy [xjasonlyu/tun2socks](https://github.com/xjasonlyu/tun2socks) ☆`5,623`
 - Secure TCP/UDP tunneling with TLS [NodePassProject/nodepass](https://github.com/NodePassProject/nodepass) ☆`302`
 ## Queues & Pub/Sub
 
@@ -1137,20 +1136,20 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="queues--pubsub--brokers"></a>
 **Brokers**
 
-- High-performance NATS message server [nats-io/nats-server](https://github.com/nats-io/nats-server) ☆`21,387`
+- High-performance NATS message server [nats-io/nats-server](https://github.com/nats-io/nats-server) ☆`21,378`
 - High-performance pub/sub broker [emitter-io/emitter](https://github.com/emitter-io/emitter) ☆`4,010`
-- Embeddable MQTT v5 broker [mochi-mqtt/server](https://github.com/mochi-mqtt/server) ☆`1,974`
+- Embeddable MQTT v5 broker [mochi-mqtt/server](https://github.com/mochi-mqtt/server) ☆`1,975`
 
 <a id="queues--pubsub--clients--libraries"></a>
 **Clients & Libraries**
 
-- Simple, reliable, and efficient distributed task queue in Go [hibiken/asynq](https://github.com/hibiken/asynq) ☆`13,890`
-- Sarama is a Go library for Apache Kafka. [IBM/sarama](https://github.com/IBM/sarama) ☆`12,524`
-- Scalable real-time messaging server [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) ☆`11,119`
-- Building event-driven applications the easy way in Go. [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) ☆`9,994`
+- Simple, reliable, and efficient distributed task queue in Go [hibiken/asynq](https://github.com/hibiken/asynq) ☆`13,888`
+- Sarama is a Go library for Apache Kafka. [IBM/sarama](https://github.com/IBM/sarama) ☆`12,528`
+- Scalable real-time messaging server [centrifugal/centrifugo](https://github.com/centrifugal/centrifugo) ☆`11,115`
+- Building event-driven applications the easy way in Go. [ThreeDotsLabs/watermill](https://github.com/ThreeDotsLabs/watermill) ☆`9,992`
 - A push notification server written in Go (Golang). [appleboy/gorush](https://github.com/appleboy/gorush) ☆`8,810`
 - Async task queue with message passing [RichardKnop/machinery](https://github.com/RichardKnop/machinery) ☆`7,978`
-- Golang client for NATS, the cloud native messaging system. [nats-io/nats.go](https://github.com/nats-io/nats.go) ☆`6,835`
+- Golang client for NATS, the cloud native messaging system. [nats-io/nats.go](https://github.com/nats-io/nats.go) ☆`6,834`
 - Server-Sent Events hub [dunglas/mercure](https://github.com/dunglas/mercure) ☆`5,382`
 - Confluent's Apache Kafka Golang client [confluentinc/confluent-kafka-go](https://github.com/confluentinc/confluent-kafka-go) ☆`5,175`
 - Minimalist websocket framework for Go [olahol/melody](https://github.com/olahol/melody) ☆`4,077`
@@ -1169,7 +1168,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 - High-performance rule matching [SchwarzDigits/hypermatch](https://github.com/SchwarzDigits/hypermatch) ☆`41`
 ## Science
 
-- Numeric libraries for Go [gonum/gonum](https://github.com/gonum/gonum) ☆`8,465`
+- Numeric libraries for Go [gonum/gonum](https://github.com/gonum/gonum) ☆`8,466`
 - Plotting and visualization [gonum/plot](https://github.com/gonum/plot) ☆`2,970`
 - 2D geometry types and utilities [paulmach/orb](https://github.com/paulmach/orb) ☆`1,144`
 - Digital Signal Processing for Go [madelynnblue/go-dsp](https://github.com/madelynnblue/go-dsp) ☆`912`
@@ -1183,11 +1182,11 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="scripting--embeddable-languages"></a>
 **Embeddable Languages**
 
-- The modern PHP app server [php/frankenphp](https://github.com/php/frankenphp) ☆`11,605`
+- The modern PHP app server [php/frankenphp](https://github.com/php/frankenphp) ☆`11,604`
 - Expression evaluation for Go [expr-lang/expr](https://github.com/expr-lang/expr) ☆`8,112`
-- ECMAScript engine in pure Go [dop251/goja](https://github.com/dop251/goja) ☆`7,235`
+- ECMAScript engine in pure Go [dop251/goja](https://github.com/dop251/goja) ☆`7,236`
 - Lua VM and compiler in Go [yuin/gopher-lua](https://github.com/yuin/gopher-lua) ☆`7,019`
-- Fast script language for Go [d5/tengo](https://github.com/d5/tengo) ☆`3,848`
+- Fast script language for Go [d5/tengo](https://github.com/d5/tengo) ☆`3,849`
 - Lua VM in Go [Shopify/go-lua](https://github.com/Shopify/go-lua) ☆`3,471`
 - Common Expression Language for Go [cel-expr/cel-go](https://github.com/cel-expr/cel-go) ☆`3,184`
 - Starlark config language in Go [google/starlark-go](https://github.com/google/starlark-go) ☆`2,813`
@@ -1205,7 +1204,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 - Generate Go code from OpenAPI 3 specs [oapi-codegen/oapi-codegen](https://github.com/oapi-codegen/oapi-codegen) ☆`8,705`
 - Code generator for Go [dave/jennifer](https://github.com/dave/jennifer) ☆`3,642`
 - Generate interface decorators [hexdigest/gowrap](https://github.com/hexdigest/gowrap) ☆`1,343`
-- Enum generator for Go [abice/go-enum](https://github.com/abice/go-enum) ☆`965`
+- Enum generator for Go [abice/go-enum](https://github.com/abice/go-enum) ☆`964`
 - Generate type-safe converters [jmattheis/goverter](https://github.com/jmattheis/goverter) ☆`892`
 - Code generation tools for Go [rjeczalik/interfaces](https://github.com/rjeczalik/interfaces) ☆`431`
 - Copy values between types [switchupcb/copygen](https://github.com/switchupcb/copygen) ☆`406`
@@ -1217,7 +1216,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **Certificates**
 
 - Let's Encrypt/ACME client and library written in Go [go-acme/lego](https://github.com/go-acme/lego) ☆`10,114`
-- Private certificate authority and ACME server [smallstep/certificates](https://github.com/smallstep/certificates) ☆`9,162`
+- Private certificate authority and ACME server [smallstep/certificates](https://github.com/smallstep/certificates) ☆`9,161`
 - Automatic HTTPS certificate management [caddyserver/certmagic](https://github.com/caddyserver/certmagic) ☆`5,634`
 - Apache htpasswd Parser for Go. [tg123/go-htpasswd](https://github.com/tg123/go-htpasswd) ☆`50`
 - SSL certificate abstraction [adrianosela/sslmgr](https://github.com/adrianosela/sslmgr) ☆`33`
@@ -1225,10 +1224,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="security--cryptography"></a>
 **Cryptography**
 
-- Simple encryption tool [FiloSottile/age](https://github.com/FiloSottile/age) ☆`24,971`
-- Zanzibar-inspired permissions DB [authzed/spicedb](https://github.com/authzed/spicedb) ☆`7,287`
+- Simple encryption tool [FiloSottile/age](https://github.com/FiloSottile/age) ☆`24,961`
+- Zanzibar-inspired permissions DB [authzed/spicedb](https://github.com/authzed/spicedb) ☆`7,286`
 - Encrypted overlay filesystem written in Go [rfjakob/gocryptfs](https://github.com/rfjakob/gocryptfs) ☆`4,849`
-- Software sandbox for storage of sensitive information in memory. [awnumar/memguard](https://github.com/awnumar/memguard) ☆`2,773`
+- Software sandbox for storage of sensitive information in memory. [awnumar/memguard](https://github.com/awnumar/memguard) ☆`2,774`
 - Cryptographic framework for data protection [cossacklabs/themis](https://github.com/cossacklabs/themis) ☆`1,985`
 - A simple, semantic and developer-friendly crypto package for golang [dromara/dongle](https://github.com/dromara/dongle) ☆`1,104`
 - Fast and secure initramfs generator [anatol/booster](https://github.com/anatol/booster) ☆`698`
@@ -1244,20 +1243,20 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **WAF & Protection**
 
 - Cameradar hacks its way into RTSP videosurveillance cameras [Ullaakut/cameradar](https://github.com/Ullaakut/cameradar) ☆`5,447`
-- ModSecurity-compatible WAF in Go [corazawaf/coraza](https://github.com/corazawaf/coraza) ☆`4,126`
+- ModSecurity-compatible WAF in Go [corazawaf/coraza](https://github.com/corazawaf/coraza) ☆`4,125`
 - Captcha of base64 image string [mojocn/base64Captcha](https://github.com/mojocn/base64Captcha) ☆`2,364`
 - HTTP middleware for Go that facilitates some quick security wins. [unrolled/secure](https://github.com/unrolled/secure) ☆`2,361`
 - AI-powered honeypot framework [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub) ☆`2,304`
 - Secure vault for PII/PHI/KYC records [securitybunker/databunker](https://github.com/securitybunker/databunker) ☆`1,502`
-- Database security proxy [cossacklabs/acra](https://github.com/cossacklabs/acra) ☆`1,508`
+- Database security proxy [cossacklabs/acra](https://github.com/cossacklabs/acra) ☆`1,507`
 - Go bindings for YARA [hillu/go-yara](https://github.com/hillu/go-yara) ☆`390`
 - Easy captcha library [steambap/captcha](https://github.com/steambap/captcha) ☆`163`
 
 <a id="security--zero-trust"></a>
 **Zero Trust**
 
-- Code signing and transparency for containers and binaries [sigstore/cosign](https://github.com/sigstore/cosign) ☆`6,547`
-- Zero trust networking platform [openziti/ziti](https://github.com/openziti/ziti) ☆`4,555`
+- Code signing and transparency for containers and binaries [sigstore/cosign](https://github.com/sigstore/cosign) ☆`6,546`
+- Zero trust networking platform [openziti/ziti](https://github.com/openziti/ziti) ☆`4,554`
 - The SPIFFE Runtime Environment [spiffe/spire](https://github.com/spiffe/spire) ☆`2,675`
 - SPIFFE plus Vault for secretless authentication [philips-labs/spiffe-vault](https://github.com/philips-labs/spiffe-vault) ☆`101`
 ## Testing & Quality
@@ -1266,20 +1265,20 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="testing--quality--benchmarks"></a>
 **Benchmarks**
 
-- Web framework benchmarks [smallnest/go-web-framework-benchmark](https://github.com/smallnest/go-web-framework-benchmark) ☆`2,127`
+- Web framework benchmarks [smallnest/go-web-framework-benchmark](https://github.com/smallnest/go-web-framework-benchmark) ☆`2,128`
 - Serialization benchmarks for Go [alecthomas/go_serialization_benchmarks](https://github.com/alecthomas/go_serialization_benchmarks) ☆`1,624`
 - Go(lang) benchmarks - (measure the speed of golang) [SimonWaldherr/golang-benchmarks](https://github.com/SimonWaldherr/golang-benchmarks) ☆`144`
 
 <a id="testing--quality--code-analysis"></a>
 **Code Analysis**
 
-- Fast linters runner for Go [golangci/golangci-lint](https://github.com/golangci/golangci-lint) ☆`19,601`
-- Fast code counter and stats [boyter/scc](https://github.com/boyter/scc) ☆`8,954`
-- Fast, extensible Go linter [revive-lint/revive](https://github.com/revive-lint/revive) ☆`5,586`
-- Errcheck checks that you checked errors. [kisielk/errcheck](https://github.com/kisielk/errcheck) ☆`2,536`
+- Fast linters runner for Go [golangci/golangci-lint](https://github.com/golangci/golangci-lint) ☆`19,603`
+- Fast code counter and stats [boyter/scc](https://github.com/boyter/scc) ☆`8,953`
+- Fast, extensible Go linter [revive-lint/revive](https://github.com/revive-lint/revive) ☆`5,585`
+- Errcheck checks that you checked errors. [kisielk/errcheck](https://github.com/kisielk/errcheck) ☆`2,537`
 - The most opinionated Go source code linter for code audit. [go-critic/go-critic](https://github.com/go-critic/go-critic) ☆`2,085`
 - Fast OpenAPI linter [daveshanley/vacuum](https://github.com/daveshanley/vacuum) ☆`1,166`
-- Remove unnecessary type conversions [mdempsky/unconvert](https://github.com/mdempsky/unconvert) ☆`390`
+- Remove unnecessary type conversions [mdempsky/unconvert](https://github.com/mdempsky/unconvert) ☆`391`
 - Check errors are wrapped [tomarrell/wrapcheck](https://github.com/tomarrell/wrapcheck) ☆`375`
 - Code clone detection tool [mibk/dupl](https://github.com/mibk/dupl) ☆`374`
 - Show status of Go repositories [shurcooL/gostatus](https://github.com/shurcooL/gostatus) ☆`246`
@@ -1292,7 +1291,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="testing--quality--mock"></a>
 **Mock**
 
-- Mock code autogenerator for Go [vektra/mockery](https://github.com/vektra/mockery) ☆`7,185`
+- Mock code autogenerator for Go [vektra/mockery](https://github.com/vektra/mockery) ☆`7,184`
 - SQL mock driver for testing [DATA-DOG/go-sqlmock](https://github.com/DATA-DOG/go-sqlmock) ☆`6,575`
 - Random fake data generator written in go [brianvoe/gofakeit](https://github.com/brianvoe/gofakeit) ☆`5,413`
 - GoMock is a mocking framework for the Go programming language. [uber-go/mock](https://github.com/uber-go/mock) ☆`3,437`
@@ -1311,16 +1310,16 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="testing--quality--performance"></a>
 **Performance**
 
-- Distributed tracing platform [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,537`
+- Distributed tracing platform [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,539`
 - Kubernetes-native observability [pixie-io/pixie](https://github.com/pixie-io/pixie) ☆`6,567`
-- Visualize Go runtime metrics [arl/statsviz](https://github.com/arl/statsviz) ☆`3,646`
+- Visualize Go runtime metrics [arl/statsviz](https://github.com/arl/statsviz) ☆`3,647`
 - Add trace spans to Go functions [nikolaydubina/go-instrument](https://github.com/nikolaydubina/go-instrument) ☆`303`
-- Manual memory management for Go [joetifa2003/mm-go](https://github.com/joetifa2003/mm-go) ☆`195`
+- Manual memory management for Go [joetifa2003/mm-go](https://github.com/joetifa2003/mm-go) ☆`196`
 
 <a id="testing--quality--browser-automation"></a>
 **Browser Automation**
 
-- Chrome DevTools Protocol driver [chromedp/chromedp](https://github.com/chromedp/chromedp) ☆`13,418`
+- Chrome DevTools Protocol driver [chromedp/chromedp](https://github.com/chromedp/chromedp) ☆`13,419`
 - Chrome DevTools driver for scraping [go-rod/rod](https://github.com/go-rod/rod) ☆`7,172`
 - Web screenshot utility with Chrome [sensepost/gowitness](https://github.com/sensepost/gowitness) ☆`4,598`
 - Browser automation for Chromium, Firefox, WebKit [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go) ☆`3,556`
@@ -1329,19 +1328,19 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="testing--quality--testing-frameworks"></a>
 **Testing Frameworks**
 
-- Assertions and mocks for testing [stretchr/testify](https://github.com/stretchr/testify) ☆`26,256`
+- Assertions and mocks for testing [stretchr/testify](https://github.com/stretchr/testify) ☆`26,258`
 - API testing with auto mocks [keploy/keploy](https://github.com/keploy/keploy) ☆`20,270`
-- TCP proxy for chaos testing [Shopify/toxiproxy](https://github.com/Shopify/toxiproxy) ☆`12,610`
+- TCP proxy for chaos testing [Shopify/toxiproxy](https://github.com/Shopify/toxiproxy) ☆`12,613`
 - Docker containers for integration tests [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) ☆`5,072`
 - Package for comparing Go values in tests [google/go-cmp](https://github.com/google/go-cmp) ☆`4,683`
 - Cucumber for golang [cucumber/godog](https://github.com/cucumber/godog) ☆`2,700`
 - End-to-end HTTP and REST API testing for Go. [gavv/httpexpect](https://github.com/gavv/httpexpect) ☆`2,722`
 - Test with ephemeral Docker containers [orlangure/gnomock](https://github.com/orlangure/gnomock) ☆`1,486`
 - Record and replay HTTP for tests [dnaeon/go-vcr](https://github.com/dnaeon/go-vcr) ☆`1,400`
-- Embedded PostgreSQL for testing [fergusstrange/embedded-postgres](https://github.com/fergusstrange/embedded-postgres) ☆`1,268`
+- Embedded PostgreSQL for testing [fergusstrange/embedded-postgres](https://github.com/fergusstrange/embedded-postgres) ☆`1,269`
 - Rails-like test fixtures for Go [go-testfixtures/testfixtures](https://github.com/go-testfixtures/testfixtures) ☆`1,241`
-- API testing for HTTP and gRPC [chapar-rest/chapar](https://github.com/chapar-rest/chapar) ☆`764`
-- Testing utilities for Go [gotestyourself/gotest.tools](https://github.com/gotestyourself/gotest.tools) ☆`579`
+- API testing for HTTP and gRPC [chapar-rest/chapar](https://github.com/chapar-rest/chapar) ☆`765`
+- Testing utilities for Go [gotestyourself/gotest.tools](https://github.com/gotestyourself/gotest.tools) ☆`578`
 - Flexible deep comparison in tests [maxatome/go-testdeep](https://github.com/maxatome/go-testdeep) ☆`467`
 - Testing API Handler written in Golang. [appleboy/gofight](https://github.com/appleboy/gofight) ☆`445`
 - End to end functional test and automation framework [viant/endly](https://github.com/viant/endly) ☆`268`
@@ -1364,9 +1363,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="testing--quality--validation"></a>
 **Validation**
 
-- Struct and field validation for Go [go-playground/validator](https://github.com/go-playground/validator) ☆`20,249`
+- Struct and field validation for Go [go-playground/validator](https://github.com/go-playground/validator) ☆`20,251`
 - Zod-inspired schema validation [Oudwins/zog](https://github.com/Oudwins/zog) ☆`1,224`
-- Struct and data validation [gookit/validate](https://github.com/gookit/validate) ☆`1,166`
+- Struct and data validation [gookit/validate](https://github.com/gookit/validate) ☆`1,167`
 - Struct validation using tags [twharmon/govalid](https://github.com/twharmon/govalid) ☆`120`
 - Check digit algorithms [osamingo/checkdigit](https://github.com/osamingo/checkdigit) ☆`114`
 - Request validation package [marrow16/valix](https://github.com/marrow16/valix) ☆`32`
@@ -1383,10 +1382,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="text--nlp--markup-languages"></a>
 **Markup Languages**
 
-- Markdown parser for Go [yuin/goldmark](https://github.com/yuin/goldmark) ☆`5,138`
+- Markdown parser for Go [yuin/goldmark](https://github.com/yuin/goldmark) ☆`5,137`
 - TOML parser with reflection [BurntSushi/toml](https://github.com/BurntSushi/toml) ☆`5,040`
 - Convert HTML to Markdown [JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown) ☆`3,862`
-- TOML library for Go [pelletier/go-toml](https://github.com/pelletier/go-toml) ☆`2,012`
+- TOML library for Go [pelletier/go-toml](https://github.com/pelletier/go-toml) ☆`2,011`
 - XPath for HTML queries [antchfx/htmlquery](https://github.com/antchfx/htmlquery) ☆`785`
 - Universal format converter [mmalcek/bafi](https://github.com/mmalcek/bafi) ☆`117`
 
@@ -1395,7 +1394,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 
 - URL-friendly slugify [gosimple/slug](https://github.com/gosimple/slug) ☆`1,338`
 - Rune width for terminals [mattn/go-runewidth](https://github.com/mattn/go-runewidth) ☆`731`
-- Flexible regex constructor [hedhyw/rex](https://github.com/hedhyw/rex) ☆`212`
+- Flexible regex constructor [hedhyw/rex](https://github.com/hedhyw/rex) ☆`213`
 - Swear filter for Go [JoshuaDoes/gofuckyourself](https://github.com/JoshuaDoes/gofuckyourself) ☆`72`
 
 <a id="text--nlp--morphological-analyzers"></a>
@@ -1408,10 +1407,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="text--nlp--parsersencodersdecoders"></a>
 **Parsers/Encoders/Decoders**
 
-- Shell parser and formatter [mvdan/sh](https://github.com/mvdan/sh) ☆`9,282`
+- Shell parser and formatter [mvdan/sh](https://github.com/mvdan/sh) ☆`9,283`
 - Parse RSS, Atom, JSON feeds [mmcdole/gofeed](https://github.com/mmcdole/gofeed) ☆`2,895`
 - Encode structs to URL query strings [google/go-querystring](https://github.com/google/go-querystring) ☆`2,146`
-- Natural language date parser [olebedev/when](https://github.com/olebedev/when) ☆`1,467`
+- Natural language date parser [olebedev/when](https://github.com/olebedev/when) ☆`1,468`
 - NMEA sentence parser [adrianmo/go-nmea](https://github.com/adrianmo/go-nmea) ☆`268`
 - Dump any Go variable [yassinebenaid/godump](https://github.com/yassinebenaid/godump) ☆`224`
 - EditorConfig core in Go [editorconfig/editorconfig-core-go](https://github.com/editorconfig/editorconfig-core-go) ☆`160`
@@ -1421,8 +1420,8 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="text--nlp--scrapers"></a>
 **Scrapers**
 
-- Web scraping framework for Go [gocolly/colly](https://github.com/gocolly/colly) ☆`25,616`
-- JQuery-like HTML manipulation [PuerkitoBio/goquery](https://github.com/PuerkitoBio/goquery) ☆`15,005`
+- Web scraping framework for Go [gocolly/colly](https://github.com/gocolly/colly) ☆`25,617`
+- JQuery-like HTML manipulation [PuerkitoBio/goquery](https://github.com/PuerkitoBio/goquery) ☆`15,007`
 - Extract URLs from text [mvdan/xurls](https://github.com/mvdan/xurls) ☆`1,268`
 - The unix-way web crawler [s0rg/crawley](https://github.com/s0rg/crawley) ☆`341`
 
@@ -1443,9 +1442,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="text--nlp--translation"></a>
 **Translation**
 
-- Translate Go programs [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n) ☆`3,556`
+- Translate Go programs [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n) ☆`3,557`
 - GNU gettext for Go [leonelquinteros/gotext](https://github.com/leonelquinteros/gotext) ☆`516`
-- Gettext-based translation library [vorlif/spreak](https://github.com/vorlif/spreak) ☆`94`
+- Gettext-based translation library [vorlif/spreak](https://github.com/vorlif/spreak) ☆`95`
 - Cyrillic to Latin transliteration [mehanizm/iuliia-go](https://github.com/mehanizm/iuliia-go) ☆`56`
 ## Third-party APIs
 
@@ -1453,8 +1452,8 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="third-party-apis--cloud-provider-apis"></a>
 **Cloud Provider APIs**
 
-- Google Cloud Client Libraries for Go. [googleapis/google-cloud-go](https://github.com/googleapis/google-cloud-go) ☆`4,560`
-- Auto-generated Google APIs for Go. [googleapis/google-api-go-client](https://github.com/googleapis/google-api-go-client) ☆`4,500`
+- Google Cloud Client Libraries for Go. [googleapis/google-cloud-go](https://github.com/googleapis/google-cloud-go) ☆`4,559`
+- Auto-generated Google APIs for Go. [googleapis/google-api-go-client](https://github.com/googleapis/google-api-go-client) ☆`4,499`
 - AWS SDK for the Go programming language. [aws/aws-sdk-go-v2](https://github.com/aws/aws-sdk-go-v2) ☆`3,700`
 - High-performance object storage [minio/minio-go](https://github.com/minio/minio-go) ☆`3,026`
 - Simple AWS S3 library using REST [rhnvrm/simples3](https://github.com/rhnvrm/simples3) ☆`217`
@@ -1487,27 +1486,27 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="utilities--build--release"></a>
 **Build & Release**
 
-- Release engineering simplified [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ☆`16,224`
+- Release engineering simplified [goreleaser/goreleaser](https://github.com/goreleaser/goreleaser) ☆`16,227`
 - Automated changelog tool [miniscruff/changie](https://github.com/miniscruff/changie) ☆`931`
 - Remove old AWS Lambda versions [karl-cardenas-coding/go-lambda-cleanup](https://github.com/karl-cardenas-coding/go-lambda-cleanup) ☆`98`
 
 <a id="utilities--cli-tools"></a>
 **CLI Tools**
 
-- The world’s fastest framework for building websites. [gohugoio/hugo](https://github.com/gohugoio/hugo) ☆`90,770`
-- Command-line fuzzy finder [junegunn/fzf](https://github.com/junegunn/fzf) ☆`84,952`
-- Simple terminal UI for git commands [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) ☆`84,521`
-- Explore Docker image layers [wagoodman/dive](https://github.com/wagoodman/dive) ☆`54,817`
-- GitHub’s official command line tool [cli/cli](https://github.com/cli/cli) ☆`47,617`
-- A tool for glamorous shell scripts [charmbracelet/gum](https://github.com/charmbracelet/gum) ☆`24,800`
-- The personal information dashboard for your terminal [wtfutil/wtf](https://github.com/wtfutil/wtf) ☆`17,170`
-- Universal SQL CLI [xo/usql](https://github.com/xo/usql) ☆`10,212`
-- Terminal session manager [joshmedeski/sesh](https://github.com/joshmedeski/sesh) ☆`2,963`
+- The world’s fastest framework for building websites. [gohugoio/hugo](https://github.com/gohugoio/hugo) ☆`90,762`
+- Command-line fuzzy finder [junegunn/fzf](https://github.com/junegunn/fzf) ☆`84,949`
+- Simple terminal UI for git commands [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) ☆`84,515`
+- Explore Docker image layers [wagoodman/dive](https://github.com/wagoodman/dive) ☆`54,816`
+- GitHub’s official command line tool [cli/cli](https://github.com/cli/cli) ☆`47,610`
+- A tool for glamorous shell scripts [charmbracelet/gum](https://github.com/charmbracelet/gum) ☆`24,801`
+- The personal information dashboard for your terminal [wtfutil/wtf](https://github.com/wtfutil/wtf) ☆`17,169`
+- Universal SQL CLI [xo/usql](https://github.com/xo/usql) ☆`10,211`
+- Terminal session manager [joshmedeski/sesh](https://github.com/joshmedeski/sesh) ☆`2,961`
 - Instant terminal sharing [owenthereal/upterm](https://github.com/owenthereal/upterm) ☆`1,369`
 - Binary editor in Go [itchyny/bed](https://github.com/itchyny/bed) ☆`1,348`
 - CLI for managing repositories [alajmo/mani](https://github.com/alajmo/mani) ☆`810`
 - Control mouse/keyboard remotely [Unrud/remote-touchpad](https://github.com/Unrud/remote-touchpad) ☆`703`
-- Fast disk usage analyzer [chenquan/diskusage](https://github.com/chenquan/diskusage) ☆`309`
+- Fast disk usage analyzer [chenquan/diskusage](https://github.com/chenquan/diskusage) ☆`310`
 - Generate Wi-Fi QR codes [reugn/wifiqr](https://github.com/reugn/wifiqr) ☆`288`
 - Interactive JSON log viewer [hedhyw/json-log-viewer](https://github.com/hedhyw/json-log-viewer) ☆`244`
 - Git contributions graph generator [hrtsegv/gitcs](https://github.com/hrtsegv/gitcs) ☆`137`
@@ -1517,9 +1516,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="utilities--data-conversion"></a>
 **Data Conversion**
 
-- Lodash-style utilities for Go [samber/lo](https://github.com/samber/lo) ☆`21,454`
+- Lodash-style utilities for Go [samber/lo](https://github.com/samber/lo) ☆`21,456`
 - Comprehensive util library [duke-git/lancet](https://github.com/duke-git/lancet) ☆`5,305`
-- Merge Go structs and maps [darccio/mergo](https://github.com/darccio/mergo) ☆`3,106`
+- Merge Go structs and maps [darccio/mergo](https://github.com/darccio/mergo) ☆`3,107`
 - Pretty-printer for Go structs [goforj/godump](https://github.com/goforj/godump) ☆`1,764`
 - Data filtering and conversion [gookit/filter](https://github.com/gookit/filter) ☆`151`
 - High-performance generic functions [tiendc/gofn](https://github.com/tiendc/gofn) ☆`54`
@@ -1528,12 +1527,12 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="utilities--database-extensions"></a>
 **Database Extensions**
 
-- Scan database rows to structs [georgysavva/scany](https://github.com/georgysavva/scany) ☆`1,525`
+- Scan database rows to structs [georgysavva/scany](https://github.com/georgysavva/scany) ☆`1,526`
 
 <a id="utilities--date-and-time"></a>
 **Date and Time**
 
-- Developer-friendly time package [dromara/carbon](https://github.com/dromara/carbon) ☆`5,223`
+- Developer-friendly time package [dromara/carbon](https://github.com/dromara/carbon) ☆`5,224`
 - Persian calendar for Go [yaa110/go-persian-calendar](https://github.com/yaa110/go-persian-calendar) ☆`244`
 - Better DateTimes for Go [bykof/gostradamus](https://github.com/bykof/gostradamus) ☆`208`
 - Fast ISO8601 date parser [relvacode/iso8601](https://github.com/relvacode/iso8601) ☆`170`
@@ -1542,7 +1541,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="utilities--dependency-injection"></a>
 **Dependency Injection**
 
-- DI-based application framework [uber-go/fx](https://github.com/uber-go/fx) ☆`7,737`
+- DI-based application framework [uber-go/fx](https://github.com/uber-go/fx) ☆`7,738`
 - Reflection-based DI toolkit [uber-go/dig](https://github.com/uber-go/dig) ☆`4,512`
 - Simple DI for Go [goioc/di](https://github.com/goioc/di) ☆`377`
 - DI framework for Go [i-love-flamingo/dingo](https://github.com/i-love-flamingo/dingo) ☆`189`
@@ -1558,26 +1557,26 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **Error Handling**
 
 - Represent multiple errors as one [hashicorp/go-multierror](https://github.com/hashicorp/go-multierror) ☆`2,597`
-- Error library with portability [cockroachdb/errors](https://github.com/cockroachdb/errors) ☆`2,489`
+- Error library with portability [cockroachdb/errors](https://github.com/cockroachdb/errors) ☆`2,488`
 - Errors with readable stack traces [rotisserie/eris](https://github.com/rotisserie/eris) ☆`1,792`
 - Errors with stack trace [ztrue/tracerr](https://github.com/ztrue/tracerr) ☆`1,126`
-- Structured error handling [samber/oops](https://github.com/samber/oops) ☆`998`
+- Structured error handling [samber/oops](https://github.com/samber/oops) ☆`999`
 - Composable error wrapping [Southclaws/fault](https://github.com/Southclaws/fault) ☆`306`
 
 <a id="utilities--file-handling"></a>
 **File Handling**
 
-- Easily and securely send things from one computer to another [schollz/croc](https://github.com/schollz/croc) ☆`41,222`
-- Excel XLSX library for Go [qax-os/excelize](https://github.com/qax-os/excelize) ☆`21,188`
+- Easily and securely send things from one computer to another [schollz/croc](https://github.com/schollz/croc) ☆`41,221`
+- Excel XLSX library for Go [qax-os/excelize](https://github.com/qax-os/excelize) ☆`21,190`
 - PDF processor in Go [pdfcpu/pdfcpu](https://github.com/pdfcpu/pdfcpu) ☆`8,950`
-- Filesystem abstraction for Go [spf13/afero](https://github.com/spf13/afero) ☆`6,731`
-- Fast disk usage analyzer [dundee/gdu](https://github.com/dundee/gdu) ☆`6,291`
+- Filesystem abstraction for Go [spf13/afero](https://github.com/spf13/afero) ☆`6,732`
+- Fast disk usage analyzer [dundee/gdu](https://github.com/dundee/gdu) ☆`6,293`
 - Office document library [unidoc/unioffice](https://github.com/unidoc/unioffice) ☆`4,950`
-- Temporary file upload system [root-gg/plik](https://github.com/root-gg/plik) ☆`1,868`
+- Temporary file upload system [root-gg/plik](https://github.com/root-gg/plik) ☆`1,866`
 - HTML to PDF wrapper [SebastiaanKlippert/go-wkhtmltopdf](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) ☆`1,181`
 - Pure golang package for reading and writing xz-compressed files [ulikunitz/xz](https://github.com/ulikunitz/xz) ☆`564`
 - Create and extract archives [mholt/archives](https://github.com/mholt/archives) ☆`459`
-- Abstract file storage [viant/afs](https://github.com/viant/afs) ☆`422`
+- Abstract file storage [viant/afs](https://github.com/viant/afs) ☆`421`
 - Virtual file system for Go [C2FO/vfs](https://github.com/C2FO/vfs) ☆`372`
 - Decompression library bindings [gen2brain/go-unarr](https://github.com/gen2brain/go-unarr) ☆`311`
 - Go library for reading and writing Microsoft Docx [gomutex/godocx](https://github.com/gomutex/godocx) ☆`277`
@@ -1590,8 +1589,8 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="utilities--forms"></a>
 **Forms**
 
-- CSRF protection middleware [justinas/nosurf](https://github.com/justinas/nosurf) ☆`1,756`
-- CSRF prevention middleware [gorilla/csrf](https://github.com/gorilla/csrf) ☆`1,211`
+- CSRF protection middleware [justinas/nosurf](https://github.com/justinas/nosurf) ☆`1,757`
+- CSRF prevention middleware [gorilla/csrf](https://github.com/gorilla/csrf) ☆`1,212`
 - URL values to structs [go-playground/form](https://github.com/go-playground/form) ☆`940`
 - HTTP request to struct binding [ggicci/httpin](https://github.com/ggicci/httpin) ☆`391`
 - Encode structs to query params [sonh/qs](https://github.com/sonh/qs) ☆`81`
@@ -1601,7 +1600,7 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **Functional**
 
 - Monads and FP for Go [samber/mo](https://github.com/samber/mo) ☆`3,440`
-- Iterator library for Go [BooleanCat/go-functional](https://github.com/BooleanCat/go-functional) ☆`538`
+- Iterator library for Go [BooleanCat/go-functional](https://github.com/BooleanCat/go-functional) ☆`537`
 - Functional helpers for Go [rjNemo/underscore](https://github.com/rjNemo/underscore) ☆`118`
 
 <a id="utilities--general"></a>
@@ -1634,17 +1633,17 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="utilities--logging"></a>
 **Logging**
 
-- Structured, pluggable logging for Go. [sirupsen/logrus](https://github.com/sirupsen/logrus) ☆`25,772`
+- Structured, pluggable logging for Go. [sirupsen/logrus](https://github.com/sirupsen/logrus) ☆`25,773`
 - Fast structured logging [uber-go/zap](https://github.com/uber-go/zap) ☆`24,709`
-- Zero allocation JSON logger [rs/zerolog](https://github.com/rs/zerolog) ☆`12,539`
+- Zero allocation JSON logger [rs/zerolog](https://github.com/rs/zerolog) ☆`12,544`
 - Leveled execution logs [golang/glog](https://github.com/golang/glog) ☆`3,595`
 - Colored pretty printer for Go [k0kubun/pp](https://github.com/k0kubun/pp) ☆`2,055`
-- TUI for journald, Docker, K8s logs [Lifailon/lazyjournal](https://github.com/Lifailon/lazyjournal) ☆`1,469`
+- TUI for journald, Docker, K8s logs [Lifailon/lazyjournal](https://github.com/Lifailon/lazyjournal) ☆`1,466`
 - Colorized slog handler [lmittmann/tint](https://github.com/lmittmann/tint) ☆`1,380`
 - Official Sentry SDK for Go [getsentry/sentry-go](https://github.com/getsentry/sentry-go) ☆`1,111`
 - Fastest structured logging [phuslu/log](https://github.com/phuslu/log) ☆`883`
-- Workflow design for slog handlers [samber/slog-multi](https://github.com/samber/slog-multi) ☆`647`
-- Configurable logging library [gookit/slog](https://github.com/gookit/slog) ☆`557`
+- Workflow design for slog handlers [samber/slog-multi](https://github.com/samber/slog-multi) ☆`648`
+- Configurable logging library [gookit/slog](https://github.com/gookit/slog) ☆`558`
 - Pretty-print HTTP requests [henvic/httpretty](https://github.com/henvic/httpretty) ☆`457`
 - SQL database logger [simukti/sqldb-logger](https://github.com/simukti/sqldb-logger) ☆`381`
 - Logging utilities for Go [hashicorp/logutils](https://github.com/hashicorp/logutils) ☆`372`
@@ -1663,8 +1662,8 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="utilities--project-layout"></a>
 **Project Layout**
 
-- Standard Go project layout [golang-standards/project-layout](https://github.com/golang-standards/project-layout) ☆`56,767`
-- Spin up Go projects with popular frameworks [Melkeydev/go-blueprint](https://github.com/Melkeydev/go-blueprint) ☆`8,988`
+- Standard Go project layout [golang-standards/project-layout](https://github.com/golang-standards/project-layout) ☆`56,766`
+- Spin up Go projects with popular frameworks [Melkeydev/go-blueprint](https://github.com/Melkeydev/go-blueprint) ☆`8,987`
 - K8s service starter kit [ardanlabs/service](https://github.com/ardanlabs/service) ☆`4,147`
 - Full-stack web development starter kit [mikestefanello/pagoda](https://github.com/mikestefanello/pagoda) ☆`2,965`
 - CLI for building Go apps [go-nunu/nunu](https://github.com/go-nunu/nunu) ☆`2,610`
@@ -1684,13 +1683,13 @@ Go libraries, tools, and applications from the community. This awesome list is a
 - Fault tolerance patterns [failsafe-go/failsafe-go](https://github.com/failsafe-go/failsafe-go) ☆`2,271`
 - Hystrix-like circuit breaker [cep21/circuit](https://github.com/cep21/circuit) ☆`815`
 - Distributed rate limiters [mennanov/limiters](https://github.com/mennanov/limiters) ☆`656`
-- Advanced retry mechanism [kamilsk/retry](https://github.com/kamilsk/retry) ☆`345`
+- Advanced retry mechanism [kamilsk/retry](https://github.com/kamilsk/retry) ☆`344`
 - High-performance rate limiter [webriots/rate](https://github.com/webriots/rate) ☆`173`
 
 <a id="utilities--strings"></a>
 **Strings**
 
-- String functions from other langs [huandu/xstrings](https://github.com/huandu/xstrings) ☆`1,413`
+- String functions from other langs [huandu/xstrings](https://github.com/huandu/xstrings) ☆`1,414`
 - CLI string operations [abhimanyu003/sttr](https://github.com/abhimanyu003/sttr) ☆`1,350`
 - String case conversions [gobeam/stringy](https://github.com/gobeam/stringy) ☆`249`
 - String utilities for Go [ozgio/strutil](https://github.com/ozgio/strutil) ☆`206`
@@ -1699,10 +1698,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 **System & Process**
 
 - EBPF library for Go [cilium/ebpf](https://github.com/cilium/ebpf) ☆`8,070`
-- Crash your app in style [maruel/panicparse](https://github.com/maruel/panicparse) ☆`3,703`
+- Crash your app in style [maruel/panicparse](https://github.com/maruel/panicparse) ☆`3,704`
 - Cross-platform supervisor [immortal/immortal](https://github.com/immortal/immortal) ☆`845`
 - Delve is a debugger for the Go programming language. [derekparker/delve](https://github.com/derekparker/delve) ☆`660`
-- Transpile C to Go [gotranspile/cxgo](https://github.com/gotranspile/cxgo) ☆`400`
+- Transpile C to Go [gotranspile/cxgo](https://github.com/gotranspile/cxgo) ☆`401`
 
 <a id="utilities--uuid"></a>
 **UUID**
@@ -1726,9 +1725,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="version-control--packages--package-management"></a>
 **Package Management**
 
-- SBOM generator for containers [anchore/syft](https://github.com/anchore/syft) ☆`10,095`
-- A Go module datastore and proxy [gomods/athens](https://github.com/gomods/athens) ☆`4,842`
-- Update, export, and migrate binaries from $GOBIN [nao1215/gup](https://github.com/nao1215/gup) ☆`642`
+- SBOM generator for containers [anchore/syft](https://github.com/anchore/syft) ☆`10,093`
+- A Go module datastore and proxy [gomods/athens](https://github.com/gomods/athens) ☆`4,840`
+- Update, export, and migrate binaries from $GOBIN [nao1215/gup](https://github.com/nao1215/gup) ☆`643`
 - An independent package manager for compiled binaries. [marwanhawari/stew](https://github.com/marwanhawari/stew) ☆`365`
 - TUI for Go dependency updates [chaindead/modup](https://github.com/chaindead/modup) ☆`65`
 
@@ -1748,9 +1747,9 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="web-development--microservices"></a>
 **Microservices**
 
-- Microservices framework with CLI tools [zeromicro/go-zero](https://github.com/zeromicro/go-zero) ☆`33,479`
-- Your ultimate Go microservices framework for the cloud-native era. [go-kratos/kratos](https://github.com/go-kratos/kratos) ☆`26,060`
-- A framework for apps, agents, and services [micro/go-micro](https://github.com/micro/go-micro) ☆`23,079`
+- Microservices framework with CLI tools [zeromicro/go-zero](https://github.com/zeromicro/go-zero) ☆`33,478`
+- Your ultimate Go microservices framework for the cloud-native era. [go-kratos/kratos](https://github.com/go-kratos/kratos) ☆`26,063`
+- A framework for apps, agents, and services [micro/go-micro](https://github.com/micro/go-micro) ☆`23,081`
 - Feature-rich RPC framework [smallnest/rpcx](https://github.com/smallnest/rpcx) ☆`8,315`
 - High-performance Go RPC framework [cloudwego/kitex](https://github.com/cloudwego/kitex) ☆`8,084`
 - Code generation framework for Go [go-dev-frame/sponge](https://github.com/go-dev-frame/sponge) ☆`2,861`
@@ -1764,16 +1763,16 @@ Go libraries, tools, and applications from the community. This awesome list is a
 
 - Idiomatic HTTP Middleware for Golang [urfave/negroni](https://github.com/urfave/negroni) ☆`7,526`
 - Go minifiers for web formats [tdewolff/minify](https://github.com/tdewolff/minify) ☆`4,164`
-- Go net/http configurable handler to handle CORS requests [rs/cors](https://github.com/rs/cors) ☆`2,902`
+- Go net/http configurable handler to handle CORS requests [rs/cors](https://github.com/rs/cors) ☆`2,903`
 - Simple middleware to rate-limit HTTP requests. [didip/tollbooth](https://github.com/didip/tollbooth) ☆`2,850`
-- Render JSON, XML, HTML, binary [unrolled/render](https://github.com/unrolled/render) ☆`2,003`
+- Render JSON, XML, HTML, binary [unrolled/render](https://github.com/unrolled/render) ☆`2,005`
 - Go fault injection library [lingrino/go-fault](https://github.com/lingrino/go-fault) ☆`556`
 - Perhaps the best CORS middleware library for Go [jub0bs/cors](https://github.com/jub0bs/cors) ☆`228`
 
 <a id="web-development--routers"></a>
 **Routers**
 
-- Lightweight idiomatic HTTP router [go-chi/chi](https://github.com/go-chi/chi) ☆`23,298`
+- Lightweight idiomatic HTTP router [go-chi/chi](https://github.com/go-chi/chi) ☆`23,296`
 - A lightning fast HTTP router [gowww/router](https://github.com/gowww/router) ☆`185`
 - Bxog is a simple and fast HTTP router for Go (HTTP request multiplexer). [claygod/Bxog](https://github.com/claygod/Bxog) ☆`104`
 - A golang http router based on trie tree. [bmf-san/goblin](https://github.com/bmf-san/goblin) ☆`82`
@@ -1783,8 +1782,8 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="web-development--template-engines"></a>
 **Template Engines**
 
-- A language for writing HTML user interfaces in Go. [a-h/templ](https://github.com/a-h/templ) ☆`10,625`
-- Fast template engine for Go [valyala/quicktemplate](https://github.com/valyala/quicktemplate) ☆`3,328`
+- A language for writing HTML user interfaces in Go. [a-h/templ](https://github.com/a-h/templ) ☆`10,626`
+- Fast template engine for Go [valyala/quicktemplate](https://github.com/valyala/quicktemplate) ☆`3,329`
 - Create PDFs with Bootstrap grid [johnfercher/maroto](https://github.com/johnfercher/maroto) ☆`2,791`
 - Jet template engine [CloudyKit/jet](https://github.com/CloudyKit/jet) ☆`1,409`
 - A Liquid template engine in Go [osteele/liquid](https://github.com/osteele/liquid) ☆`365`
@@ -1794,19 +1793,19 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="web-development--web-frameworks"></a>
 **Web Frameworks**
 
-- High-performance HTTP framework [gin-gonic/gin](https://github.com/gin-gonic/gin) ☆`89,733`
-- Express inspired web framework written in Go [gofiber/fiber](https://github.com/gofiber/fiber) ☆`41,095`
-- High-performance web framework [beego/beego](https://github.com/beego/beego) ☆`32,483`
+- High-performance HTTP framework [gin-gonic/gin](https://github.com/gin-gonic/gin) ☆`89,732`
+- Express inspired web framework written in Go [gofiber/fiber](https://github.com/gofiber/fiber) ☆`41,094`
+- High-performance web framework [beego/beego](https://github.com/beego/beego) ☆`32,485`
 - High performance, minimalist Go web framework [labstack/echo](https://github.com/labstack/echo) ☆`32,925`
-- Microservice framework for Go [gofr-dev/gofr](https://github.com/gofr-dev/gofr) ☆`20,746`
+- Microservice framework for Go [gofr-dev/gofr](https://github.com/gofr-dev/gofr) ☆`20,748`
 - Powerful full-stack framework [gogf/gf](https://github.com/gogf/gf) ☆`13,338`
 - High-performance HTTP framework [cloudwego/hertz](https://github.com/cloudwego/hertz) ☆`7,420`
 - Design-first API framework [goadesign/goa](https://github.com/goadesign/goa) ☆`6,123`
-- Go Implementation For Apache Dubbo . [apache/dubbo-go](https://github.com/apache/dubbo-go) ☆`5,008`
+- Go Implementation For Apache Dubbo . [apache/dubbo-go](https://github.com/apache/dubbo-go) ☆`5,007`
 - The full-featured Golang Development Framework skeleton [goravel/goravel](https://github.com/goravel/goravel) ☆`5,000`
-- Huma REST/HTTP API Framework for Golang with OpenAPI 3.1 [danielgtaylor/huma](https://github.com/danielgtaylor/huma) ☆`4,624`
+- Huma REST/HTTP API Framework for Golang with OpenAPI 3.1 [danielgtaylor/huma](https://github.com/danielgtaylor/huma) ☆`4,622`
 - Modern Confluence alternative [documize/community](https://github.com/documize/community) ☆`2,420`
-- UI components for Templ [axadrn/shadcn-templ](https://github.com/axadrn/shadcn-templ) ☆`1,824`
+- UI components for Templ [axadrn/shadcn-templ](https://github.com/axadrn/shadcn-templ) ☆`1,821`
 - Web framework with OpenAPI 3 [go-fuego/fuego](https://github.com/go-fuego/fuego) ☆`1,785`
 - The enterprise REST API framework [go-goyave/goyave](https://github.com/go-goyave/goyave) ☆`1,788`
 - Micro web framework on fasthttp [savsgio/atreugo](https://github.com/savsgio/atreugo) ☆`1,302`
@@ -1841,8 +1840,8 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="workflow--scheduling--job-scheduler"></a>
 **Job Scheduler**
 
-- Background tasks, AI agents, and durable workflows [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) ☆`8,479`
-- Easy and fluent Go cron scheduling [go-co-op/gocron](https://github.com/go-co-op/gocron) ☆`7,203`
+- Background tasks, AI agents, and durable workflows [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) ☆`8,475`
+- Easy and fluent Go cron scheduling [go-co-op/gocron](https://github.com/go-co-op/gocron) ☆`7,205`
 - Minimalist and zero-dependency scheduling library for Go [reugn/go-quartz](https://github.com/reugn/go-quartz) ☆`2,018`
 - Lightweight cron expression parser [adhocore/gronx](https://github.com/adhocore/gronx) ☆`516`
 - Simple but powerful DAG scheduler and dashboard [fieldryand/goflow](https://github.com/fieldryand/goflow) ☆`484`
@@ -1855,10 +1854,10 @@ Go libraries, tools, and applications from the community. This awesome list is a
 <a id="workflow--scheduling--workflow-frameworks"></a>
 **Workflow Frameworks**
 
-- Temporal service [temporalio/temporal](https://github.com/temporalio/temporal) ☆`25,158`
-- Workflow Engine for Kubernetes [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) ☆`17,166`
-- Fancy stream processing made operationally mundane [redpanda-data/connect](https://github.com/redpanda-data/connect) ☆`8,831`
-- Workflow engine with Web UI [dagucloud/dagu](https://github.com/dagucloud/dagu) ☆`4,857`
+- Temporal service [temporalio/temporal](https://github.com/temporalio/temporal) ☆`25,154`
+- Workflow Engine for Kubernetes [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) ☆`17,168`
+- Fancy stream processing made operationally mundane [redpanda-data/connect](https://github.com/redpanda-data/connect) ☆`8,830`
+- Workflow engine with Web UI [dagucloud/dagu](https://github.com/dagucloud/dagu) ☆`4,853`
 - ETL streaming parser for Go [jf-tech/omniparser](https://github.com/jf-tech/omniparser) ☆`1,086`
 - Task-parallel programming library [noneback/go-taskflow](https://github.com/noneback/go-taskflow) ☆`646`
 - Cadence workflow client for Go [cadence-workflow/cadence-go-client](https://github.com/cadence-workflow/cadence-go-client) ☆`381`
@@ -1871,106 +1870,106 @@ Go libraries, tools, and applications from the community. This awesome list is a
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Runs open models on your machine, or through its cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`190,671`
-1. Production-Grade Container Scheduling and Management [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ☆`127,807`
-1. Reverse proxy for a server behind NAT [fatedier/frp](https://github.com/fatedier/frp) ☆`111,197`
-1. Open Source Continuous File Synchronization [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,826`
-1. The world’s fastest framework for building websites. [gohugoio/hugo](https://github.com/gohugoio/hugo) ☆`90,770`
-1. High-performance HTTP framework [gin-gonic/gin](https://github.com/gin-gonic/gin) ☆`89,733`
-1. Command-line fuzzy finder [junegunn/fzf](https://github.com/junegunn/fzf) ☆`84,952`
-1. Simple terminal UI for git commands [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) ☆`84,521`
-1. Multi-platform web server with HTTPS [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,232`
-1. Dashboards for metrics, logs, and traces [grafana/grafana](https://github.com/grafana/grafana) ☆`78,613`
-1. Run your GitHub Actions locally [nektos/act](https://github.com/nektos/act) ☆`72,964`
-1. Container ecosystem components [moby/moby](https://github.com/moby/moby) ☆`72,405`
-1. The Prometheus monitoring system and time series database. [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,425`
-1. The Cloud Native Application Proxy [traefik/traefik](https://github.com/traefik/traefik) ☆`66,023`
-1. Syncs files with cloud storage [rclone/rclone](https://github.com/rclone/rclone) ☆`61,787`
-1. Self-hosted Git service [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,705`
-1. Standard Go project layout [golang-standards/project-layout](https://github.com/golang-standards/project-layout) ☆`56,767`
-1. Explore Docker image layers [wagoodman/dive](https://github.com/wagoodman/dive) ☆`54,817`
-1. The lazier way to manage everything docker [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) ☆`53,629`
-1. Distributed key-value store [etcd-io/etcd](https://github.com/etcd-io/etcd) ☆`52,762`
-1. Go implementation of the Ethereum protocol [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) ☆`51,505`
-1. Runs open models for chat, images, and speech on your machines [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,963`
-1. GitHub’s official command line tool [cli/cli](https://github.com/cli/cli) ☆`47,617`
-1. Self-hosted control server for Tailscale [juanfont/headscale](https://github.com/juanfont/headscale) ☆`47,034`
-1. Cloud-native vector database [milvus-io/milvus](https://github.com/milvus-io/milvus) ☆`46,909`
-1. A powerful little TUI framework [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) ☆`46,120`
-1. A Commander for modern Go CLI interactions [spf13/cobra](https://github.com/spf13/cobra) ☆`44,965`
-1. Easily and securely send things from one computer to another [schollz/croc](https://github.com/schollz/croc) ☆`41,222`
-1. Finds vulnerabilities and secrets in images and repos [aquasecurity/trivy](https://github.com/aquasecurity/trivy) ☆`41,165`
-1. The easiest, most secure way to use WireGuard and 2FA. [tailscale/tailscale](https://github.com/tailscale/tailscale) ☆`41,135`
-1. Express inspired web framework written in Go [gofiber/fiber](https://github.com/gofiber/fiber) ☆`41,095`
-1. Cloud-native distributed SQL DB [pingcap/tidb](https://github.com/pingcap/tidb) ☆`40,840`
-1. The fantastic ORM library for Golang, aims to be developer friendly [go-gorm/gorm](https://github.com/go-gorm/gorm) ☆`40,030`
-1. End-to-end developer platform [harness/harness](https://github.com/harness/harness) ☆`39,127`
-1. Connect, secure, control, and observe services. [istio/istio](https://github.com/istio/istio) ☆`38,601`
-1. Fast, secure backup program [restic/restic](https://github.com/restic/restic) ☆`37,966`
-1. Fast distributed storage for blobs [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,678`
-1. Kubernetes CLI To Manage Your Clusters In Style! [derailed/k9s](https://github.com/derailed/k9s) ☆`35,266`
-1. Lightweight Kubernetes [k3s-io/k3s](https://github.com/k3s-io/k3s) ☆`34,742`
-1. Microservices framework with CLI tools [zeromicro/go-zero](https://github.com/zeromicro/go-zero) ☆`33,479`
+1. Runs open models on your machine, or through its cloud [ollama/ollama](https://github.com/ollama/ollama) ☆`190,600`
+1. Production-Grade Container Scheduling and Management [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) ☆`127,794`
+1. Reverse proxy for a server behind NAT [fatedier/frp](https://github.com/fatedier/frp) ☆`111,191`
+1. Open Source Continuous File Synchronization [syncthing/syncthing](https://github.com/syncthing/syncthing) ☆`91,816`
+1. The world’s fastest framework for building websites. [gohugoio/hugo](https://github.com/gohugoio/hugo) ☆`90,762`
+1. High-performance HTTP framework [gin-gonic/gin](https://github.com/gin-gonic/gin) ☆`89,732`
+1. Command-line fuzzy finder [junegunn/fzf](https://github.com/junegunn/fzf) ☆`84,949`
+1. Simple terminal UI for git commands [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) ☆`84,515`
+1. Multi-platform web server with HTTPS [caddyserver/caddy](https://github.com/caddyserver/caddy) ☆`80,222`
+1. Dashboards for metrics, logs, and traces [grafana/grafana](https://github.com/grafana/grafana) ☆`78,602`
+1. Run your GitHub Actions locally [nektos/act](https://github.com/nektos/act) ☆`72,960`
+1. Container ecosystem components [moby/moby](https://github.com/moby/moby) ☆`72,403`
+1. The Prometheus monitoring system and time series database. [prometheus/prometheus](https://github.com/prometheus/prometheus) ☆`68,427`
+1. The Cloud Native Application Proxy [traefik/traefik](https://github.com/traefik/traefik) ☆`66,016`
+1. Syncs files with cloud storage [rclone/rclone](https://github.com/rclone/rclone) ☆`61,774`
+1. Self-hosted Git service [go-gitea/gitea](https://github.com/go-gitea/gitea) ☆`59,700`
+1. Standard Go project layout [golang-standards/project-layout](https://github.com/golang-standards/project-layout) ☆`56,766`
+1. Explore Docker image layers [wagoodman/dive](https://github.com/wagoodman/dive) ☆`54,816`
+1. The lazier way to manage everything docker [jesseduffield/lazydocker](https://github.com/jesseduffield/lazydocker) ☆`53,627`
+1. Distributed key-value store [etcd-io/etcd](https://github.com/etcd-io/etcd) ☆`52,758`
+1. Go implementation of the Ethereum protocol [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) ☆`51,504`
+1. Runs open models for chat, images, and speech on your machines [mudler/LocalAI](https://github.com/mudler/LocalAI) ☆`50,946`
+1. GitHub’s official command line tool [cli/cli](https://github.com/cli/cli) ☆`47,610`
+1. Self-hosted control server for Tailscale [juanfont/headscale](https://github.com/juanfont/headscale) ☆`47,011`
+1. Cloud-native vector database [milvus-io/milvus](https://github.com/milvus-io/milvus) ☆`46,906`
+1. A powerful little TUI framework [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) ☆`46,118`
+1. A Commander for modern Go CLI interactions [spf13/cobra](https://github.com/spf13/cobra) ☆`44,967`
+1. Easily and securely send things from one computer to another [schollz/croc](https://github.com/schollz/croc) ☆`41,221`
+1. Express inspired web framework written in Go [gofiber/fiber](https://github.com/gofiber/fiber) ☆`41,094`
+1. The easiest, most secure way to use WireGuard and 2FA. [tailscale/tailscale](https://github.com/tailscale/tailscale) ☆`41,086`
+1. Finds vulnerabilities and secrets in images and repos [aquasecurity/trivy](https://github.com/aquasecurity/trivy) ☆`40,997`
+1. Cloud-native distributed SQL DB [pingcap/tidb](https://github.com/pingcap/tidb) ☆`40,841`
+1. The fantastic ORM library for Golang, aims to be developer friendly [go-gorm/gorm](https://github.com/go-gorm/gorm) ☆`40,032`
+1. End-to-end developer platform [harness/harness](https://github.com/harness/harness) ☆`39,123`
+1. Connect, secure, control, and observe services. [istio/istio](https://github.com/istio/istio) ☆`38,602`
+1. Fast, secure backup program [restic/restic](https://github.com/restic/restic) ☆`37,963`
+1. Fast distributed storage for blobs [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) ☆`36,673`
+1. Kubernetes CLI To Manage Your Clusters In Style! [derailed/k9s](https://github.com/derailed/k9s) ☆`35,265`
+1. Lightweight Kubernetes [k3s-io/k3s](https://github.com/k3s-io/k3s) ☆`34,743`
+1. Microservices framework with CLI tools [zeromicro/go-zero](https://github.com/zeromicro/go-zero) ☆`33,478`
 1. High performance, minimalist Go web framework [labstack/echo](https://github.com/labstack/echo) ☆`32,925`
-1. Cloud native distributed SQL database [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) ☆`32,684`
-1. A modern load testing tool, using Go and JavaScript [grafana/k6](https://github.com/grafana/k6) ☆`32,578`
-1. High-performance web framework [beego/beego](https://github.com/beego/beego) ☆`32,483`
-1. Run Kubernetes locally [kubernetes/minikube](https://github.com/kubernetes/minikube) ☆`32,311`
-1. Container runtimes on macOS (and Linux) with minimal setup [abiosoft/colima](https://github.com/abiosoft/colima) ☆`32,102`
-1. Mesh network across machines you control [netbirdio/netbird](https://github.com/netbirdio/netbird) ☆`31,915`
-1. Scalable datastore for metrics, events, and real-time analytics [influxdata/influxdb](https://github.com/influxdata/influxdb) ☆`31,866`
-1. The Kubernetes Package Manager [helm/helm](https://github.com/helm/helm) ☆`30,792`
-1. Go configuration with fangs [spf13/viper](https://github.com/spf13/viper) ☆`30,608`
+1. Cloud native distributed SQL database [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) ☆`32,680`
+1. A modern load testing tool, using Go and JavaScript [grafana/k6](https://github.com/grafana/k6) ☆`32,577`
+1. High-performance web framework [beego/beego](https://github.com/beego/beego) ☆`32,485`
+1. Run Kubernetes locally [kubernetes/minikube](https://github.com/kubernetes/minikube) ☆`32,313`
+1. Container runtimes on macOS (and Linux) with minimal setup [abiosoft/colima](https://github.com/abiosoft/colima) ☆`32,094`
+1. Mesh network across machines you control [netbirdio/netbird](https://github.com/netbirdio/netbird) ☆`31,894`
+1. Scalable datastore for metrics, events, and real-time analytics [influxdata/influxdb](https://github.com/influxdata/influxdb) ☆`31,868`
+1. The Kubernetes Package Manager [helm/helm](https://github.com/helm/helm) ☆`30,795`
+1. Go configuration with fangs [spf13/viper](https://github.com/spf13/viper) ☆`30,613`
 1. Container registry with access control and scanning [goharbor/harbor](https://github.com/goharbor/harbor) ☆`30,223`
-1. Like Prometheus, but for logs. [grafana/loki](https://github.com/grafana/loki) ☆`29,620`
-1. Cross platform GUI toolkit in Go inspired by Material Design [fyne-io/fyne](https://github.com/fyne-io/fyne) ☆`28,922`
-1. Assertions and mocks for testing [stretchr/testify](https://github.com/stretchr/testify) ☆`26,256`
-1. Your ultimate Go microservices framework for the cloud-native era. [go-kratos/kratos](https://github.com/go-kratos/kratos) ☆`26,060`
+1. Like Prometheus, but for logs. [grafana/loki](https://github.com/grafana/loki) ☆`29,621`
+1. Cross platform GUI toolkit in Go inspired by Material Design [fyne-io/fyne](https://github.com/fyne-io/fyne) ☆`28,925`
+1. Assertions and mocks for testing [stretchr/testify](https://github.com/stretchr/testify) ☆`26,258`
+1. Your ultimate Go microservices framework for the cloud-native era. [go-kratos/kratos](https://github.com/go-kratos/kratos) ☆`26,063`
 1. EBPF-based Networking, Security, and Observability [cilium/cilium](https://github.com/cilium/cilium) ☆`26,031`
-1. Pulumi - Infrastructure as Code in any programming language [pulumi/pulumi](https://github.com/pulumi/pulumi) ☆`26,015`
-1. Structured, pluggable logging for Go. [sirupsen/logrus](https://github.com/sirupsen/logrus) ☆`25,772`
-1. Web scraping framework for Go [gocolly/colly](https://github.com/gocolly/colly) ☆`25,616`
-1. HTTP load testing tool and library. It's over 9000! [tsenart/vegeta](https://github.com/tsenart/vegeta) ☆`25,275`
-1. Dolt – Git for Data [dolthub/dolt](https://github.com/dolthub/dolt) ☆`25,163`
-1. Temporal service [temporalio/temporal](https://github.com/temporalio/temporal) ☆`25,158`
-1. Delve is a debugger for the Go programming language. [go-delve/delve](https://github.com/go-delve/delve) ☆`25,000`
-1. Simple encryption tool [FiloSottile/age](https://github.com/FiloSottile/age) ☆`24,971`
-1. Declarative Continuous Deployment for Kubernetes [argoproj/argo-cd](https://github.com/argoproj/argo-cd) ☆`24,847`
-1. A tool for glamorous shell scripts [charmbracelet/gum](https://github.com/charmbracelet/gum) ☆`24,800`
+1. Pulumi - Infrastructure as Code in any programming language [pulumi/pulumi](https://github.com/pulumi/pulumi) ☆`26,016`
+1. Structured, pluggable logging for Go. [sirupsen/logrus](https://github.com/sirupsen/logrus) ☆`25,773`
+1. Web scraping framework for Go [gocolly/colly](https://github.com/gocolly/colly) ☆`25,617`
+1. HTTP load testing tool and library. It's over 9000! [tsenart/vegeta](https://github.com/tsenart/vegeta) ☆`25,278`
+1. Dolt – Git for Data [dolthub/dolt](https://github.com/dolthub/dolt) ☆`25,159`
+1. Temporal service [temporalio/temporal](https://github.com/temporalio/temporal) ☆`25,154`
+1. Delve is a debugger for the Go programming language. [go-delve/delve](https://github.com/go-delve/delve) ☆`24,998`
+1. Simple encryption tool [FiloSottile/age](https://github.com/FiloSottile/age) ☆`24,961`
+1. Declarative Continuous Deployment for Kubernetes [argoproj/argo-cd](https://github.com/argoproj/argo-cd) ☆`24,844`
+1. A tool for glamorous shell scripts [charmbracelet/gum](https://github.com/charmbracelet/gum) ☆`24,801`
 1. Fast structured logging [uber-go/zap](https://github.com/uber-go/zap) ☆`24,709`
-1. Fast CLI framework for Go [urfave/cli](https://github.com/urfave/cli) ☆`24,337`
-1. Live reload for Go apps [air-verse/air](https://github.com/air-verse/air) ☆`24,200`
-1. Distributed tracing platform [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,537`
-1. Fast HTTP package for Go [valyala/fasthttp](https://github.com/valyala/fasthttp) ☆`23,530`
-1. Lightweight idiomatic HTTP router [go-chi/chi](https://github.com/go-chi/chi) ☆`23,298`
-1. The Go language implementation of gRPC. HTTP/2 based RPC [grpc/grpc-go](https://github.com/grpc/grpc-go) ☆`23,146`
-1. A framework for apps, agents, and services [micro/go-micro](https://github.com/micro/go-micro) ☆`23,079`
+1. Fast CLI framework for Go [urfave/cli](https://github.com/urfave/cli) ☆`24,339`
+1. Live reload for Go apps [air-verse/air](https://github.com/air-verse/air) ☆`24,203`
+1. Distributed tracing platform [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) ☆`23,539`
+1. Fast HTTP package for Go [valyala/fasthttp](https://github.com/valyala/fasthttp) ☆`23,532`
+1. Lightweight idiomatic HTTP router [go-chi/chi](https://github.com/go-chi/chi) ☆`23,296`
+1. The Go language implementation of gRPC. HTTP/2 based RPC [grpc/grpc-go](https://github.com/grpc/grpc-go) ☆`23,147`
+1. A framework for apps, agents, and services [micro/go-micro](https://github.com/micro/go-micro) ☆`23,081`
 1. Linux virtual machines, with a focus on running containers [lima-vm/lima](https://github.com/lima-vm/lima) ☆`22,689`
 1. Redis Go client [redis/go-redis](https://github.com/redis/go-redis) ☆`22,306`
 1. High-performance graph database for real-time use cases [dgraph-io/dgraph](https://github.com/dgraph-io/dgraph) ☆`21,861`
-1. An open and reliable container runtime [containerd/containerd](https://github.com/containerd/containerd) ☆`21,610`
-1. Database clustering for MySQL [vitessio/vitess](https://github.com/vitessio/vitess) ☆`21,455`
-1. Lodash-style utilities for Go [samber/lo](https://github.com/samber/lo) ☆`21,454`
-1. High-performance NATS message server [nats-io/nats-server](https://github.com/nats-io/nats-server) ☆`21,387`
-1. Access gateway for servers, Kubernetes, and databases [gravitational/teleport](https://github.com/gravitational/teleport) ☆`21,209`
-1. Excel XLSX library for Go [qax-os/excelize](https://github.com/qax-os/excelize) ☆`21,188`
-1. Terminal JSON viewer & processor [antonmedv/fx](https://github.com/antonmedv/fx) ☆`20,750`
-1. Microservice framework for Go [gofr-dev/gofr](https://github.com/gofr-dev/gofr) ☆`20,746`
-1. Authorization library for Go [apache/casbin](https://github.com/apache/casbin) ☆`20,557`
+1. An open and reliable container runtime [containerd/containerd](https://github.com/containerd/containerd) ☆`21,615`
+1. Database clustering for MySQL [vitessio/vitess](https://github.com/vitessio/vitess) ☆`21,459`
+1. Lodash-style utilities for Go [samber/lo](https://github.com/samber/lo) ☆`21,456`
+1. High-performance NATS message server [nats-io/nats-server](https://github.com/nats-io/nats-server) ☆`21,378`
+1. Access gateway for servers, Kubernetes, and databases [gravitational/teleport](https://github.com/gravitational/teleport) ☆`21,210`
+1. Excel XLSX library for Go [qax-os/excelize](https://github.com/qax-os/excelize) ☆`21,190`
+1. Terminal JSON viewer & processor [antonmedv/fx](https://github.com/antonmedv/fx) ☆`20,753`
+1. Microservice framework for Go [gofr-dev/gofr](https://github.com/gofr-dev/gofr) ☆`20,748`
+1. Authorization library for Go [apache/casbin](https://github.com/apache/casbin) ☆`20,561`
 1. API testing with auto mocks [keploy/keploy](https://github.com/keploy/keploy) ☆`20,270`
-1. Struct and field validation for Go [go-playground/validator](https://github.com/go-playground/validator) ☆`20,249`
-1. Fast linters runner for Go [golangci/golangci-lint](https://github.com/golangci/golangci-lint) ☆`19,601`
-1. Reports resource use of running containers [google/cadvisor](https://github.com/google/cadvisor) ☆`19,601`
-1. Database migrations. CLI and Golang library. [golang-migrate/migrate](https://github.com/golang-migrate/migrate) ☆`19,171`
-1. Overlay network for hosts you control [slackhq/nebula](https://github.com/slackhq/nebula) ☆`18,650`
-1. Generate type-safe code from SQL [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc) ☆`18,626`
-1. Fast time series database and monitoring [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ☆`18,379`
+1. Struct and field validation for Go [go-playground/validator](https://github.com/go-playground/validator) ☆`20,251`
+1. Fast linters runner for Go [golangci/golangci-lint](https://github.com/golangci/golangci-lint) ☆`19,603`
+1. Reports resource use of running containers [google/cadvisor](https://github.com/google/cadvisor) ☆`19,600`
+1. Database migrations. CLI and Golang library. [golang-migrate/migrate](https://github.com/golang-migrate/migrate) ☆`19,174`
+1. Overlay network for hosts you control [slackhq/nebula](https://github.com/slackhq/nebula) ☆`18,647`
+1. Generate type-safe code from SQL [sqlc-dev/sqlc](https://github.com/sqlc-dev/sqlc) ☆`18,623`
+1. Fast time series database and monitoring [VictoriaMetrics/VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) ☆`18,380`
 1. Go compiler for microcontrollers [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) ☆`18,251`
-1. Lightweight distributed SQLite [rqlite/rqlite](https://github.com/rqlite/rqlite) ☆`18,025`
-1. Collects metrics, logs, and events [influxdata/telegraf](https://github.com/influxdata/telegraf) ☆`17,962`
-1. Serves OAuth 2.0 and OpenID Connect, and uses your login app [ory/hydra](https://github.com/ory/hydra) ☆`17,732`
-1. An entity framework for Go [ent/ent](https://github.com/ent/ent) ☆`17,257`
-1. IPFS daemon with CLI, HTTP gateway, and RPC [ipfs/kubo](https://github.com/ipfs/kubo) ☆`17,210`
+1. Lightweight distributed SQLite [rqlite/rqlite](https://github.com/rqlite/rqlite) ☆`18,028`
+1. Collects metrics, logs, and events [influxdata/telegraf](https://github.com/influxdata/telegraf) ☆`17,963`
+1. Serves OAuth 2.0 and OpenID Connect, and uses your login app [ory/hydra](https://github.com/ory/hydra) ☆`17,733`
+1. An entity framework for Go [ent/ent](https://github.com/ent/ent) ☆`17,260`
+1. IPFS daemon with CLI, HTTP gateway, and RPC [ipfs/kubo](https://github.com/ipfs/kubo) ☆`17,209`
 
 
 ---
