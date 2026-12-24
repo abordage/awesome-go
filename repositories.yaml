@@ -30,6 +30,8 @@ categories:
             description: "Finds and calls UTCP tools from one client"
           - url: https://github.com/maximhq/bifrost
             description: "Routes one OpenAI-style API to many model providers"
+          - url: https://github.com/ai-dashboad/ai-panel
+            description: "Self-hosted gateway for OpenAI and Anthropic compatible APIs"
       - name: Machine Learning
         repos:
           - url: https://github.com/jbrukh/bayesian
