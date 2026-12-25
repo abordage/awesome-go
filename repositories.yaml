@@ -1610,6 +1610,8 @@ categories:
           - url: https://github.com/lingrino/vaku
             description: Extended Vault API and CLI
           - url: https://github.com/rfjakob/gocryptfs
+          - url: https://github.com/NyxSynth/nyxsynth-pqc-x402-bench
+            description: "Verifies NIST FIPS 203/204 HTTP 402 agent payments"
       - name: WAF & Protection
         repos:
           - url: https://github.com/cossacklabs/acra
